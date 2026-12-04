@@ -1,64 +1,67 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-03T07:53:58+00:00",
+  "updated_at": "2026-12-04T08:05:39+00:00",
   "items": 1600,
-  "new_records": 491,
-  "new_unique_vs_previous": 370,
+  "new_records": 115,
+  "new_unique_vs_previous": 26,
   "sources": {
     "OpenAlex": 28,
-    "Crossref": 88,
-    "arXiv": 135,
-    "Europe PMC": 240
+    "Crossref": 87,
+    "arXiv": 0,
+    "Europe PMC": 0
   },
-  "errors": {},
-  "fallback_retained": false,
+  "errors": {
+    "arXiv": "HTTP Error 429: Unknown Error",
+    "Europe PMC": "The read operation timed out"
+  },
+  "fallback_retained": true,
   "by_category": {
-    "Physics": 177,
-    "Environment": 158,
-    "Business": 27,
-    "Neuroscience": 134,
-    "Unclassified": 240,
     "Psychology": 169,
-    "Society": 58,
+    "Physics": 198,
     "AI & Computing": 240,
+    "Environment": 144,
+    "Business": 27,
+    "Neuroscience": 132,
+    "Unclassified": 240,
+    "Society": 58,
     "Robotics": 22,
-    "Biology": 123,
+    "Biology": 116,
     "Medicine": 240,
-    "Engineering": 8,
+    "Engineering": 10,
     "Design": 4
   },
   "quality_flags": {
-    "category_uncertain": 916,
-    "findings_not_explicit_in_abstract": 1103,
+    "findings_not_explicit_in_abstract": 1100,
+    "category_uncertain": 924,
     "doi_missing": 1
   },
   "quality": {
     "with_abstract": 1600,
     "without_abstract": 0,
-    "with_doi": 1298,
-    "with_open_access_indicator": 569,
-    "with_citation_metadata": 136,
-    "preprints": 301,
-    "last_7_days": 1455,
+    "with_doi": 1299,
+    "with_open_access_indicator": 588,
+    "with_citation_metadata": 160,
+    "preprints": 300,
+    "last_7_days": 1297,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 41,
-    "excluded_by_category_or_total_caps": 450,
-    "classification_uncertain": 916,
-    "without_explicit_findings": 1103,
+    "duplicate_or_replaced_candidates": 12,
+    "excluded_by_category_or_total_caps": 103,
+    "classification_uncertain": 924,
+    "without_explicit_findings": 1100,
     "by_primary_topic": {
-      "Physics": 177,
-      "Environment": 158,
-      "Business": 27,
-      "Neuroscience": 134,
-      "Unclassified": 240,
       "Psychology": 169,
-      "Society": 58,
+      "Physics": 198,
       "AI & Computing": 240,
+      "Environment": 144,
+      "Business": 27,
+      "Neuroscience": 132,
+      "Unclassified": 240,
+      "Society": 58,
       "Robotics": 22,
-      "Biology": 123,
+      "Biology": 116,
       "Medicine": 240,
-      "Engineering": 8,
+      "Engineering": 10,
       "Design": 4
     },
     "note": "Metrics describe metadata quality, not independent verification of scientific findings or peer review."
@@ -69,114 +72,90 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 733426,
-          "elapsed_ms": 755
+          "bytes": 694997,
+          "elapsed_ms": 862
         },
         {
           "status": 200,
-          "bytes": 771706,
-          "elapsed_ms": 634
+          "bytes": 770530,
+          "elapsed_ms": 721
         },
         {
           "status": 200,
-          "bytes": 701722,
-          "elapsed_ms": 570
+          "bytes": 701750,
+          "elapsed_ms": 950
         },
         {
           "status": 200,
-          "bytes": 731032,
-          "elapsed_ms": 386
+          "bytes": 730592,
+          "elapsed_ms": 1006
         },
         {
           "status": 200,
-          "bytes": 672699,
-          "elapsed_ms": 625
+          "bytes": 672259,
+          "elapsed_ms": 669
         },
         {
           "status": 200,
-          "bytes": 927897,
-          "elapsed_ms": 1332
+          "bytes": 882785,
+          "elapsed_ms": 786
         },
         {
           "status": 200,
-          "bytes": 771605,
-          "elapsed_ms": 799
+          "bytes": 763134,
+          "elapsed_ms": 747
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 88,
+      "accepted_before_dedup": 87,
       "requests": [
         {
           "status": 200,
-          "bytes": 537872,
-          "elapsed_ms": 1150
+          "bytes": 519772,
+          "elapsed_ms": 3319
         },
         {
           "status": 200,
           "bytes": 664574,
-          "elapsed_ms": 1330
+          "elapsed_ms": 4414
         },
         {
           "status": 200,
-          "bytes": 681321,
-          "elapsed_ms": 1465
+          "bytes": 708030,
+          "elapsed_ms": 3245
         },
         {
           "status": 200,
-          "bytes": 204336,
-          "elapsed_ms": 1363
+          "bytes": 204401,
+          "elapsed_ms": 3187
         }
       ],
       "error": null
     },
     "arXiv": {
-      "accepted_before_dedup": 135,
+      "accepted_before_dedup": 0,
       "requests": [
         {
-          "status": 200,
-          "bytes": 112258,
-          "elapsed_ms": 352
-        },
-        {
-          "status": 200,
-          "bytes": 109110,
-          "elapsed_ms": 292
-        },
-        {
-          "status": 200,
-          "bytes": 163174,
-          "elapsed_ms": 344
+          "error": "HTTP Error 429: Unknown Error"
         }
       ],
-      "error": null
+      "error": "HTTP Error 429: Unknown Error"
     },
     "Europe PMC": {
-      "accepted_before_dedup": 240,
+      "accepted_before_dedup": 0,
       "requests": [
         {
           "status": 200,
-          "bytes": 453266,
-          "elapsed_ms": 32887
+          "bytes": 408461,
+          "elapsed_ms": 31377
         },
         {
-          "status": 200,
-          "bytes": 367281,
-          "elapsed_ms": 5323
-        },
-        {
-          "status": 200,
-          "bytes": 348034,
-          "elapsed_ms": 5487
-        },
-        {
-          "status": 200,
-          "bytes": 336953,
-          "elapsed_ms": 8748
+          "error": "The read operation timed out"
         }
       ],
-      "error": null
+      "error": "The read operation timed out"
     }
   },
   "note": "Source counts are accepted pre-dedup. Research summaries are metadata-grounded excerpts, not independently verified findings."
