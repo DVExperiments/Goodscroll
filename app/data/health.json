@@ -1,67 +1,65 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-04T21:01:39+00:00",
+  "updated_at": "2026-12-05T08:06:40+00:00",
   "items": 1600,
-  "new_records": 250,
-  "new_unique_vs_previous": 103,
+  "new_records": 485,
+  "new_unique_vs_previous": 221,
   "sources": {
     "OpenAlex": 28,
-    "Crossref": 87,
+    "Crossref": 86,
     "arXiv": 135,
-    "Europe PMC": 0
+    "Europe PMC": 236
   },
-  "errors": {
-    "Europe PMC": "The read operation timed out"
-  },
-  "fallback_retained": true,
+  "errors": {},
+  "fallback_retained": false,
   "by_category": {
-    "Psychology": 167,
-    "Physics": 217,
-    "Society": 59,
+    "Psychology": 170,
+    "Physics": 195,
+    "Society": 62,
+    "Neuroscience": 121,
+    "Medicine": 240,
+    "Unclassified": 240,
+    "Biology": 124,
+    "Environment": 144,
+    "Business": 27,
     "AI & Computing": 240,
     "Design": 4,
     "Engineering": 12,
-    "Robotics": 20,
-    "Unclassified": 240,
-    "Neuroscience": 124,
-    "Biology": 111,
-    "Environment": 140,
-    "Business": 26,
-    "Medicine": 240
+    "Robotics": 21
   },
   "quality_flags": {
-    "findings_not_explicit_in_abstract": 1099,
-    "category_uncertain": 921,
+    "findings_not_explicit_in_abstract": 1085,
+    "category_uncertain": 932,
     "doi_missing": 1
   },
   "quality": {
     "with_abstract": 1600,
     "without_abstract": 0,
-    "with_doi": 1275,
-    "with_open_access_indicator": 613,
-    "with_citation_metadata": 164,
-    "preprints": 324,
-    "last_7_days": 1400,
+    "with_doi": 1301,
+    "with_open_access_indicator": 584,
+    "with_citation_metadata": 155,
+    "preprints": 298,
+    "last_7_days": 1265,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 72,
-    "excluded_by_category_or_total_caps": 178,
-    "classification_uncertain": 921,
-    "without_explicit_findings": 1099,
+    "duplicate_or_replaced_candidates": 187,
+    "excluded_by_category_or_total_caps": 298,
+    "classification_uncertain": 932,
+    "without_explicit_findings": 1085,
     "by_primary_topic": {
-      "Psychology": 167,
-      "Physics": 217,
-      "Society": 59,
+      "Psychology": 170,
+      "Physics": 195,
+      "Society": 62,
+      "Neuroscience": 121,
+      "Medicine": 240,
+      "Unclassified": 240,
+      "Biology": 124,
+      "Environment": 144,
+      "Business": 27,
       "AI & Computing": 240,
       "Design": 4,
       "Engineering": 12,
-      "Robotics": 20,
-      "Unclassified": 240,
-      "Neuroscience": 124,
-      "Biology": 111,
-      "Environment": 140,
-      "Business": 26,
-      "Medicine": 240
+      "Robotics": 21
     },
     "note": "Metrics describe metadata quality, not independent verification of scientific findings or peer review."
   },
@@ -72,63 +70,63 @@
         {
           "status": 200,
           "bytes": 698596,
-          "elapsed_ms": 677
+          "elapsed_ms": 392
         },
         {
           "status": 200,
-          "bytes": 778054,
-          "elapsed_ms": 510
+          "bytes": 778055,
+          "elapsed_ms": 575
         },
         {
           "status": 200,
-          "bytes": 705605,
-          "elapsed_ms": 535
+          "bytes": 705606,
+          "elapsed_ms": 346
         },
         {
           "status": 200,
           "bytes": 734240,
-          "elapsed_ms": 562
+          "elapsed_ms": 236
         },
         {
           "status": 200,
-          "bytes": 682191,
-          "elapsed_ms": 492
+          "bytes": 682192,
+          "elapsed_ms": 320
         },
         {
           "status": 200,
           "bytes": 1066233,
-          "elapsed_ms": 1111
+          "elapsed_ms": 346
         },
         {
           "status": 200,
           "bytes": 771060,
-          "elapsed_ms": 546
+          "elapsed_ms": 367
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 87,
+      "accepted_before_dedup": 86,
       "requests": [
         {
           "status": 200,
-          "bytes": 497298,
-          "elapsed_ms": 572
+          "bytes": 514748,
+          "elapsed_ms": 2889
         },
         {
           "status": 200,
           "bytes": 688351,
-          "elapsed_ms": 857
+          "elapsed_ms": 2795
         },
         {
           "status": 200,
-          "bytes": 702136,
-          "elapsed_ms": 1013
+          "bytes": 702617,
+          "elapsed_ms": 4971
         },
         {
           "status": 200,
           "bytes": 206210,
-          "elapsed_ms": 1558
+          "elapsed_ms": 3990
         }
       ],
       "error": null
@@ -139,44 +137,46 @@
         {
           "status": 200,
           "bytes": 116687,
-          "elapsed_ms": 2195
+          "elapsed_ms": 285
         },
         {
           "status": 200,
           "bytes": 109077,
-          "elapsed_ms": 823
+          "elapsed_ms": 212
         },
         {
           "status": 200,
           "bytes": 244360,
-          "elapsed_ms": 387
+          "elapsed_ms": 323
         }
       ],
       "error": null
     },
     "Europe PMC": {
-      "accepted_before_dedup": 0,
+      "accepted_before_dedup": 236,
       "requests": [
         {
           "status": 200,
-          "bytes": 403012,
-          "elapsed_ms": 2749
+          "bytes": 384413,
+          "elapsed_ms": 19751
         },
         {
           "status": 200,
-          "bytes": 435073,
-          "elapsed_ms": 1153
+          "bytes": 347322,
+          "elapsed_ms": 19528
         },
         {
           "status": 200,
-          "bytes": 357900,
-          "elapsed_ms": 1035
+          "bytes": 361077,
+          "elapsed_ms": 2253
         },
         {
-          "error": "The read operation timed out"
+          "status": 200,
+          "bytes": 358585,
+          "elapsed_ms": 3156
         }
       ],
-      "error": "The read operation timed out"
+      "error": null
     }
   },
   "note": "Source counts are accepted pre-dedup. Research summaries are metadata-grounded excerpts, not independently verified findings."
