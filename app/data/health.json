@@ -1,11 +1,11 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-10T03:23:06+00:00",
+  "updated_at": "2026-12-10T23:11:18+00:00",
   "items": 1600,
-  "new_records": 485,
-  "new_unique_vs_previous": 279,
+  "new_records": 483,
+  "new_unique_vs_previous": 270,
   "sources": {
-    "OpenAlex": 24,
+    "OpenAlex": 22,
     "Crossref": 86,
     "arXiv": 135,
     "Europe PMC": 240
@@ -14,93 +14,95 @@
   "fallback_retained": false,
   "by_category": {
     "Medicine": 240,
-    "Physics": 234,
-    "AI & Computing": 240,
-    "Design": 26,
+    "Physics": 240,
+    "Environment": 145,
+    "Neuroscience": 105,
     "Unclassified": 240,
-    "Robotics": 20,
-    "Neuroscience": 96,
-    "Biology": 127,
-    "Psychology": 135,
-    "Society": 69,
-    "Environment": 138,
-    "Business": 24,
-    "Engineering": 11
+    "Psychology": 108,
+    "Biology": 130,
+    "Society": 71,
+    "AI & Computing": 240,
+    "Design": 28,
+    "Robotics": 23,
+    "Business": 20,
+    "Engineering": 9,
+    "Creative Technology": 1
   },
   "quality_flags": {
-    "category_uncertain": 894,
-    "findings_not_explicit_in_abstract": 1057,
+    "category_uncertain": 899,
+    "findings_not_explicit_in_abstract": 1062,
     "doi_missing": 1
   },
   "quality": {
     "with_abstract": 1600,
     "without_abstract": 0,
-    "with_doi": 1184,
-    "with_open_access_indicator": 659,
-    "with_citation_metadata": 151,
-    "preprints": 415,
-    "last_7_days": 1306,
+    "with_doi": 1190,
+    "with_open_access_indicator": 629,
+    "with_citation_metadata": 160,
+    "preprints": 409,
+    "last_7_days": 1465,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 130,
-    "excluded_by_category_or_total_caps": 355,
-    "classification_uncertain": 894,
-    "without_explicit_findings": 1057,
+    "duplicate_or_replaced_candidates": 133,
+    "excluded_by_category_or_total_caps": 350,
+    "classification_uncertain": 899,
+    "without_explicit_findings": 1062,
     "by_primary_topic": {
       "Medicine": 240,
-      "Physics": 234,
-      "AI & Computing": 240,
-      "Design": 26,
+      "Physics": 240,
+      "Environment": 145,
+      "Neuroscience": 105,
       "Unclassified": 240,
-      "Robotics": 20,
-      "Neuroscience": 96,
-      "Biology": 127,
-      "Psychology": 135,
-      "Society": 69,
-      "Environment": 138,
-      "Business": 24,
-      "Engineering": 11
+      "Psychology": 108,
+      "Biology": 130,
+      "Society": 71,
+      "AI & Computing": 240,
+      "Design": 28,
+      "Robotics": 23,
+      "Business": 20,
+      "Engineering": 9,
+      "Creative Technology": 1
     },
     "note": "Metrics describe metadata quality, not independent verification of scientific findings or peer review."
   },
   "diagnostics": {
     "OpenAlex": {
-      "accepted_before_dedup": 24,
+      "accepted_before_dedup": 22,
       "requests": [
         {
           "status": 200,
-          "bytes": 703201,
-          "elapsed_ms": 733
+          "bytes": 721416,
+          "elapsed_ms": 915
         },
         {
           "status": 200,
-          "bytes": 808068,
-          "elapsed_ms": 342
+          "bytes": 814669,
+          "elapsed_ms": 531
         },
         {
           "status": 200,
-          "bytes": 714439,
-          "elapsed_ms": 555
+          "bytes": 714578,
+          "elapsed_ms": 667
         },
         {
           "status": 200,
-          "bytes": 735470,
-          "elapsed_ms": 469
+          "bytes": 735612,
+          "elapsed_ms": 440
         },
         {
           "status": 200,
-          "bytes": 692324,
-          "elapsed_ms": 581
+          "bytes": 688674,
+          "elapsed_ms": 618
         },
         {
           "status": 200,
-          "bytes": 1200927,
-          "elapsed_ms": 518
+          "bytes": 884827,
+          "elapsed_ms": 661
         },
         {
           "status": 200,
-          "bytes": 777033,
-          "elapsed_ms": 551
+          "bytes": 781354,
+          "elapsed_ms": 580
         }
       ],
       "error": null
@@ -110,23 +112,23 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 481774,
-          "elapsed_ms": 1640
+          "bytes": 487569,
+          "elapsed_ms": 3623
         },
         {
           "status": 200,
-          "bytes": 671240,
-          "elapsed_ms": 1555
+          "bytes": 660333,
+          "elapsed_ms": 2887
         },
         {
           "status": 200,
-          "bytes": 609834,
-          "elapsed_ms": 1132
+          "bytes": 660244,
+          "elapsed_ms": 2442
         },
         {
           "status": 200,
           "bytes": 190759,
-          "elapsed_ms": 1168
+          "elapsed_ms": 2595
         }
       ],
       "error": null
@@ -136,18 +138,18 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 111392,
+          "bytes": 114829,
+          "elapsed_ms": 319
+        },
+        {
+          "status": 200,
+          "bytes": 117158,
+          "elapsed_ms": 284
+        },
+        {
+          "status": 200,
+          "bytes": 170832,
           "elapsed_ms": 352
-        },
-        {
-          "status": 200,
-          "bytes": 116928,
-          "elapsed_ms": 270
-        },
-        {
-          "status": 200,
-          "bytes": 171888,
-          "elapsed_ms": 272
         }
       ],
       "error": null
@@ -157,23 +159,23 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 442200,
-          "elapsed_ms": 1206
+          "bytes": 474069,
+          "elapsed_ms": 1843
         },
         {
           "status": 200,
-          "bytes": 356448,
-          "elapsed_ms": 1006
+          "bytes": 369480,
+          "elapsed_ms": 7150
         },
         {
           "status": 200,
-          "bytes": 360858,
-          "elapsed_ms": 1229
+          "bytes": 384693,
+          "elapsed_ms": 8292
         },
         {
           "status": 200,
-          "bytes": 362547,
-          "elapsed_ms": 1039
+          "bytes": 411161,
+          "elapsed_ms": 2182
         }
       ],
       "error": null
