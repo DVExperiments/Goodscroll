@@ -1,150 +1,155 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-13T21:59:35+00:00",
+  "updated_at": "2026-12-14T14:34:34+00:00",
   "items": 1600,
-  "new_records": 382,
-  "new_unique_vs_previous": 156,
+  "new_records": 475,
+  "new_unique_vs_previous": 205,
   "sources": {
-    "OpenAlex": 7,
-    "Crossref": 0,
+    "OpenAlex": 14,
+    "Crossref": 86,
     "arXiv": 135,
     "Europe PMC": 240
   },
-  "errors": {
-    "Crossref": "HTTP Error 429: Too Many Requests"
-  },
-  "fallback_retained": true,
+  "errors": {},
+  "fallback_retained": false,
   "by_category": {
-    "Design": 31,
     "Unclassified": 240,
+    "Physics": 188,
+    "Environment": 165,
     "Medicine": 240,
-    "Engineering": 6,
-    "Neuroscience": 107,
-    "Physics": 195,
+    "Engineering": 5,
+    "Neuroscience": 116,
+    "Biology": 132,
+    "Business": 24,
+    "Psychology": 137,
     "AI & Computing": 240,
-    "Business": 25,
-    "Biology": 133,
-    "Society": 71,
-    "Environment": 159,
-    "Psychology": 130,
+    "Society": 65,
+    "Design": 26,
     "Creative Technology": 2,
-    "Robotics": 21
+    "Robotics": 20
   },
   "quality_flags": {
-    "category_uncertain": 903,
-    "findings_not_explicit_in_abstract": 1086,
+    "category_uncertain": 911,
+    "findings_not_explicit_in_abstract": 1092,
     "doi_missing": 1
   },
   "quality": {
     "with_abstract": 1600,
     "without_abstract": 0,
-    "with_doi": 1224,
-    "with_open_access_indicator": 528,
-    "with_citation_metadata": 121,
-    "preprints": 375,
-    "last_7_days": 1346,
+    "with_doi": 1227,
+    "with_open_access_indicator": 518,
+    "with_citation_metadata": 112,
+    "preprints": 372,
+    "last_7_days": 1405,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 218,
-    "excluded_by_category_or_total_caps": 164,
-    "classification_uncertain": 903,
-    "without_explicit_findings": 1086,
+    "duplicate_or_replaced_candidates": 185,
+    "excluded_by_category_or_total_caps": 290,
+    "classification_uncertain": 911,
+    "without_explicit_findings": 1092,
     "by_primary_topic": {
-      "Design": 31,
       "Unclassified": 240,
+      "Physics": 188,
+      "Environment": 165,
       "Medicine": 240,
-      "Engineering": 6,
-      "Neuroscience": 107,
-      "Physics": 195,
+      "Engineering": 5,
+      "Neuroscience": 116,
+      "Biology": 132,
+      "Business": 24,
+      "Psychology": 137,
       "AI & Computing": 240,
-      "Business": 25,
-      "Biology": 133,
-      "Society": 71,
-      "Environment": 159,
-      "Psychology": 130,
+      "Society": 65,
+      "Design": 26,
       "Creative Technology": 2,
-      "Robotics": 21
+      "Robotics": 20
     },
     "note": "Metrics describe metadata quality, not independent verification of scientific findings or peer review."
   },
   "diagnostics": {
     "OpenAlex": {
-      "accepted_before_dedup": 7,
+      "accepted_before_dedup": 14,
       "requests": [
         {
           "status": 200,
-          "bytes": 730068,
-          "elapsed_ms": 612
+          "bytes": 728646,
+          "elapsed_ms": 636
         },
         {
           "status": 200,
-          "bytes": 818949,
-          "elapsed_ms": 626
+          "bytes": 811960,
+          "elapsed_ms": 541
         },
         {
           "status": 200,
-          "bytes": 718689,
-          "elapsed_ms": 549
+          "bytes": 720844,
+          "elapsed_ms": 423
         },
         {
           "status": 200,
           "bytes": 739510,
-          "elapsed_ms": 479
+          "elapsed_ms": 467
         },
         {
           "status": 200,
-          "bytes": 691871,
+          "bytes": 691937,
+          "elapsed_ms": 454
+        },
+        {
+          "status": 200,
+          "bytes": 779461,
           "elapsed_ms": 547
         },
         {
           "status": 200,
-          "bytes": 787873,
-          "elapsed_ms": 381
-        },
-        {
-          "status": 200,
-          "bytes": 788214,
-          "elapsed_ms": 619
+          "bytes": 788042,
+          "elapsed_ms": 514
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 0,
+      "accepted_before_dedup": 86,
       "requests": [
         {
           "status": 200,
-          "bytes": 484943,
-          "elapsed_ms": 375
+          "bytes": 463673,
+          "elapsed_ms": 4067
         },
         {
           "status": 200,
-          "bytes": 662141,
-          "elapsed_ms": 464
+          "bytes": 606441,
+          "elapsed_ms": 4474
         },
         {
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": 200,
+          "bytes": 609833,
+          "elapsed_ms": 4376
+        },
+        {
+          "status": 200,
+          "bytes": 214680,
+          "elapsed_ms": 3523
         }
       ],
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": null
     },
     "arXiv": {
       "accepted_before_dedup": 135,
       "requests": [
         {
           "status": 200,
-          "bytes": 114533,
-          "elapsed_ms": 350
+          "bytes": 113730,
+          "elapsed_ms": 409
         },
         {
           "status": 200,
-          "bytes": 117823,
-          "elapsed_ms": 398
+          "bytes": 116886,
+          "elapsed_ms": 536
         },
         {
           "status": 200,
-          "bytes": 156830,
-          "elapsed_ms": 313
+          "bytes": 153185,
+          "elapsed_ms": 310
         }
       ],
       "error": null
@@ -154,23 +159,23 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 421503,
-          "elapsed_ms": 35096
+          "bytes": 449745,
+          "elapsed_ms": 9503
         },
         {
           "status": 200,
-          "bytes": 524360,
-          "elapsed_ms": 9603
+          "bytes": 529989,
+          "elapsed_ms": 2690
         },
         {
           "status": 200,
-          "bytes": 333061,
-          "elapsed_ms": 16887
+          "bytes": 352114,
+          "elapsed_ms": 16612
         },
         {
           "status": 200,
-          "bytes": 368805,
-          "elapsed_ms": 23703
+          "bytes": 493175,
+          "elapsed_ms": 11895
         }
       ],
       "error": null
