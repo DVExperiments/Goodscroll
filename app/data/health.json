@@ -1,17 +1,18 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-16T08:44:05+00:00",
+  "updated_at": "2026-12-16T21:15:32+00:00",
   "items": 1600,
-  "new_records": 238,
-  "new_unique_vs_previous": 128,
+  "new_records": 151,
+  "new_unique_vs_previous": 0,
   "sources": {
     "OpenAlex": 16,
-    "Crossref": 87,
+    "Crossref": 0,
     "arXiv": 135,
     "Europe PMC": 0
   },
   "errors": {
-    "Europe PMC": "The read operation timed out"
+    "Crossref": "HTTP Error 429: Too Many Requests",
+    "Europe PMC": "HTTP Error 503: "
   },
   "fallback_retained": true,
   "by_category": {
@@ -45,8 +46,8 @@
     "last_7_days": 1353,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 35,
-    "excluded_by_category_or_total_caps": 203,
+    "duplicate_or_replaced_candidates": 149,
+    "excluded_by_category_or_total_caps": 2,
     "classification_uncertain": 886,
     "without_explicit_findings": 1083,
     "by_primary_topic": {
@@ -73,67 +74,65 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 725546,
-          "elapsed_ms": 622
+          "bytes": 725545,
+          "elapsed_ms": 639
         },
         {
           "status": 200,
-          "bytes": 843719,
-          "elapsed_ms": 546
+          "bytes": 843718,
+          "elapsed_ms": 584
         },
         {
           "status": 200,
-          "bytes": 723291,
-          "elapsed_ms": 553
+          "bytes": 723290,
+          "elapsed_ms": 496
         },
         {
           "status": 200,
           "bytes": 739159,
-          "elapsed_ms": 506
+          "elapsed_ms": 492
         },
         {
           "status": 200,
           "bytes": 691941,
-          "elapsed_ms": 668
+          "elapsed_ms": 544
         },
         {
           "status": 200,
-          "bytes": 761081,
-          "elapsed_ms": 609
+          "bytes": 761080,
+          "elapsed_ms": 522
         },
         {
           "status": 200,
           "bytes": 803300,
-          "elapsed_ms": 639
+          "elapsed_ms": 532
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 87,
+      "accepted_before_dedup": 0,
       "requests": [
         {
           "status": 200,
           "bytes": 456962,
-          "elapsed_ms": 4414
+          "elapsed_ms": 536
         },
         {
           "status": 200,
-          "bytes": 648495,
-          "elapsed_ms": 4804
+          "bytes": 648427,
+          "elapsed_ms": 814
         },
         {
           "status": 200,
-          "bytes": 535663,
-          "elapsed_ms": 2949
+          "bytes": 507916,
+          "elapsed_ms": 637
         },
         {
-          "status": 200,
-          "bytes": 218465,
-          "elapsed_ms": 4877
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ],
-      "error": null
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "arXiv": {
       "accepted_before_dedup": 135,
@@ -141,17 +140,17 @@
         {
           "status": 200,
           "bytes": 118048,
-          "elapsed_ms": 345
+          "elapsed_ms": 1244
         },
         {
           "status": 200,
           "bytes": 114204,
-          "elapsed_ms": 279
+          "elapsed_ms": 416
         },
         {
           "status": 200,
           "bytes": 121138,
-          "elapsed_ms": 517
+          "elapsed_ms": 323
         }
       ],
       "error": null
@@ -160,10 +159,10 @@
       "accepted_before_dedup": 0,
       "requests": [
         {
-          "error": "The read operation timed out"
+          "error": "HTTP Error 503: "
         }
       ],
-      "error": "The read operation timed out"
+      "error": "HTTP Error 503: "
     }
   },
   "note": "Source counts are accepted pre-dedup. Research summaries are metadata-grounded excerpts, not independently verified findings."
