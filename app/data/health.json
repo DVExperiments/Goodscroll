@@ -1,17 +1,19 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-17T13:32:17+00:00",
+  "updated_at": "2026-12-17T22:17:07+00:00",
   "items": 1600,
-  "new_records": 479,
-  "new_unique_vs_previous": 238,
+  "new_records": 392,
+  "new_unique_vs_previous": 0,
   "sources": {
     "OpenAlex": 17,
-    "Crossref": 87,
+    "Crossref": 0,
     "arXiv": 135,
     "Europe PMC": 240
   },
-  "errors": {},
-  "fallback_retained": false,
+  "errors": {
+    "Crossref": "HTTP Error 429: Too Many Requests"
+  },
+  "fallback_retained": true,
   "by_category": {
     "Engineering": 6,
     "Society": 63,
@@ -43,8 +45,8 @@
     "last_7_days": 1297,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 167,
-    "excluded_by_category_or_total_caps": 312,
+    "duplicate_or_replaced_candidates": 391,
+    "excluded_by_category_or_total_caps": 1,
     "classification_uncertain": 889,
     "without_explicit_findings": 1075,
     "by_primary_topic": {
@@ -71,67 +73,65 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 723509,
-          "elapsed_ms": 781
+          "bytes": 723508,
+          "elapsed_ms": 657
         },
         {
           "status": 200,
           "bytes": 844002,
-          "elapsed_ms": 520
+          "elapsed_ms": 591
         },
         {
           "status": 200,
-          "bytes": 723297,
-          "elapsed_ms": 540
+          "bytes": 723296,
+          "elapsed_ms": 438
         },
         {
           "status": 200,
           "bytes": 739163,
-          "elapsed_ms": 368
+          "elapsed_ms": 370
         },
         {
           "status": 200,
-          "bytes": 683786,
-          "elapsed_ms": 849
+          "bytes": 683785,
+          "elapsed_ms": 329
         },
         {
           "status": 200,
           "bytes": 796330,
-          "elapsed_ms": 383
+          "elapsed_ms": 386
         },
         {
           "status": 200,
-          "bytes": 804142,
-          "elapsed_ms": 658
+          "bytes": 804141,
+          "elapsed_ms": 375
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 87,
+      "accepted_before_dedup": 0,
       "requests": [
         {
           "status": 200,
-          "bytes": 455891,
-          "elapsed_ms": 3976
+          "bytes": 455236,
+          "elapsed_ms": 512
         },
         {
           "status": 200,
           "bytes": 651726,
-          "elapsed_ms": 5232
+          "elapsed_ms": 259
         },
         {
           "status": 200,
           "bytes": 478112,
-          "elapsed_ms": 3945
+          "elapsed_ms": 361
         },
         {
-          "status": 200,
-          "bytes": 239480,
-          "elapsed_ms": 3548
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ],
-      "error": null
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "arXiv": {
       "accepted_before_dedup": 135,
@@ -139,17 +139,17 @@
         {
           "status": 200,
           "bytes": 114403,
-          "elapsed_ms": 356
+          "elapsed_ms": 303
         },
         {
           "status": 200,
           "bytes": 111046,
-          "elapsed_ms": 270
+          "elapsed_ms": 187
         },
         {
           "status": 200,
           "bytes": 130531,
-          "elapsed_ms": 364
+          "elapsed_ms": 210
         }
       ],
       "error": null
@@ -160,22 +160,22 @@
         {
           "status": 200,
           "bytes": 463896,
-          "elapsed_ms": 18741
+          "elapsed_ms": 1261
         },
         {
           "status": 200,
           "bytes": 375719,
-          "elapsed_ms": 30853
+          "elapsed_ms": 1345
         },
         {
           "status": 200,
-          "bytes": 386669,
-          "elapsed_ms": 8064
+          "bytes": 386909,
+          "elapsed_ms": 1341
         },
         {
           "status": 200,
           "bytes": 368012,
-          "elapsed_ms": 19260
+          "elapsed_ms": 860
         }
       ],
       "error": null
