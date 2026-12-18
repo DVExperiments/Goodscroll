@@ -1,17 +1,19 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-18T13:03:43+00:00",
+  "updated_at": "2026-12-18T22:13:32+00:00",
   "items": 1600,
-  "new_records": 479,
-  "new_unique_vs_previous": 205,
+  "new_records": 393,
+  "new_unique_vs_previous": 1,
   "sources": {
     "OpenAlex": 18,
-    "Crossref": 86,
+    "Crossref": 0,
     "arXiv": 135,
     "Europe PMC": 240
   },
-  "errors": {},
-  "fallback_retained": false,
+  "errors": {
+    "Crossref": "HTTP Error 429: Too Many Requests"
+  },
+  "fallback_retained": true,
   "by_category": {
     "Medicine": 240,
     "Biology": 122,
@@ -30,23 +32,23 @@
   },
   "quality_flags": {
     "category_uncertain": 905,
-    "findings_not_explicit_in_abstract": 1063,
+    "findings_not_explicit_in_abstract": 1064,
     "doi_missing": 3
   },
   "quality": {
     "with_abstract": 1600,
     "without_abstract": 0,
     "with_doi": 1201,
-    "with_open_access_indicator": 526,
-    "with_citation_metadata": 118,
+    "with_open_access_indicator": 527,
+    "with_citation_metadata": 119,
     "preprints": 396,
     "last_7_days": 1363,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 199,
-    "excluded_by_category_or_total_caps": 280,
+    "duplicate_or_replaced_candidates": 390,
+    "excluded_by_category_or_total_caps": 3,
     "classification_uncertain": 905,
-    "without_explicit_findings": 1063,
+    "without_explicit_findings": 1064,
     "by_primary_topic": {
       "Medicine": 240,
       "Biology": 122,
@@ -72,66 +74,59 @@
         {
           "status": 200,
           "bytes": 723376,
-          "elapsed_ms": 658
+          "elapsed_ms": 495
         },
         {
           "status": 200,
           "bytes": 844154,
-          "elapsed_ms": 791
+          "elapsed_ms": 281
         },
         {
           "status": 200,
           "bytes": 718951,
-          "elapsed_ms": 651
+          "elapsed_ms": 296
         },
         {
           "status": 200,
           "bytes": 739442,
-          "elapsed_ms": 659
+          "elapsed_ms": 276
         },
         {
           "status": 200,
           "bytes": 684822,
-          "elapsed_ms": 771
+          "elapsed_ms": 257
         },
         {
           "status": 200,
           "bytes": 790260,
-          "elapsed_ms": 601
+          "elapsed_ms": 352
         },
         {
           "status": 200,
-          "bytes": 804249,
-          "elapsed_ms": 768
+          "bytes": 804248,
+          "elapsed_ms": 289
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 86,
+      "accepted_before_dedup": 0,
       "requests": [
         {
           "status": 200,
-          "bytes": 474006,
-          "elapsed_ms": 4305
+          "bytes": 455891,
+          "elapsed_ms": 778
         },
         {
           "status": 200,
           "bytes": 651726,
-          "elapsed_ms": 3521
+          "elapsed_ms": 350
         },
         {
-          "status": 200,
-          "bytes": 506187,
-          "elapsed_ms": 3741
-        },
-        {
-          "status": 200,
-          "bytes": 239328,
-          "elapsed_ms": 3257
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ],
-      "error": null
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "arXiv": {
       "accepted_before_dedup": 135,
@@ -139,17 +134,17 @@
         {
           "status": 200,
           "bytes": 119853,
-          "elapsed_ms": 769
+          "elapsed_ms": 296
         },
         {
           "status": 200,
           "bytes": 111338,
-          "elapsed_ms": 541
+          "elapsed_ms": 275
         },
         {
           "status": 200,
           "bytes": 128894,
-          "elapsed_ms": 391
+          "elapsed_ms": 192
         }
       ],
       "error": null
@@ -160,22 +155,22 @@
         {
           "status": 200,
           "bytes": 439546,
-          "elapsed_ms": 1579
+          "elapsed_ms": 5563
         },
         {
           "status": 200,
           "bytes": 340579,
-          "elapsed_ms": 1449
+          "elapsed_ms": 5745
         },
         {
           "status": 200,
           "bytes": 339244,
-          "elapsed_ms": 1254
+          "elapsed_ms": 5443
         },
         {
           "status": 200,
           "bytes": 382369,
-          "elapsed_ms": 1396
+          "elapsed_ms": 5793
         }
       ],
       "error": null
