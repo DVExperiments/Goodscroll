@@ -18661,6 +18661,59 @@
       "has_citation_metadata": false
     },
     {
+      "id": "10.1126/sciadv.aee0340",
+      "title": "Striated fiber assemblins localize within the feeding groove of the excavate flagellate Paratrimastix pyriformis .",
+      "abstract": "The arrangement of the cytoskeleton helps trace the deep morphological evolution of microbial eukaryotes. While the structure of microtubules and actin filaments is well understood, the protein composition of other cytoskeletal structures remains largely unknown, especially in protists. We identified three ancient paralogs of striated fiber assemblins (SFAs), which were likely inherited from the last eukaryotic common ancestor (LECA). Our findings show that these paralogs are present in small heterotrophic flagellates with an ancestral feeding apparatus called the ventral feeding groove. In one species, Paratrimastix pyriformis, we used expansion microscopy to demonstrate that two SFA paralogs localize within this groove, attaching to specific microtubules and forming three independent structures. On the basis of these observations, we conclude that these proteins are part of the ancestral eukaryotic feeding apparatus. In addition, we show that they self-assemble in vitro into fibers, which are likely formed by longitudinal stacking of organizational units composed of multiples of trimers, providing the fibers with their characteristic striation.",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1126/sciadv.aee0340",
+      "authors": [
+        "Heiss AA",
+        "Peña-Diaz P",
+        "Fang YK",
+        "Konupková A",
+        "Zítek J",
+        "Novák J",
+        "Šmída A",
+        "Zelená M"
+      ],
+      "venue": "Science advances",
+      "provider": "Europe PMC",
+      "doi": "10.1126/sciadv.aee0340",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Biology",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Biology"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:protein"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "In addition, we show that they self-assemble in vitro into fibers, which are likely formed by longitudinal stacking of organizational units composed of multiples of trimers, providing the fibers with their characteristic striation.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
       "id": "10.1360/sspma-2026-0167",
       "title": "A new fourth-order kernel for Eulerian SPH",
       "abstract": "核函数决定了光滑粒子动力学（SPH）方法中光滑误差的阶次与局部数值行为，是提升数值精度与控制数值稳定性的关键。传统常用核（如三次样条）在常规均匀分布下通常导致 $\\mathcal{O}(h^2)$ 的光滑误差，提高核的光滑阶次是降低该误差的一条直接路径，但高阶核常含负值区域，从而在拉格朗日框架下引发积分误差与稳定性问题。本文利用信号处理领域的 Blackman 窗函数特性构造了一类新的四阶余弦型 SPH 核函数。该核具有严格的有限支持域和高阶可导性，且在相同支持域下其梯度幅值相较典型的拉盖尔–高斯高阶核更小，因此在邻域粒子数受限时通常产生更小的积分误差。基于欧拉 SPH 框架，我们对一系列不可压缩流动算例进行了数值模拟，结果表明该核在规则粒子分布下不存在配对不稳定性，并在相同支持域（或计算成本相当）的条件下其数值精度得到了一定程度的提升。",
@@ -89250,56 +89303,6 @@
       "explanation": {
         "question": "",
         "method": "",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1016/j.cois.2026.101675",
-      "title": "Impact of herbivorous insects on plant communities under global change: from patterns to predictions.",
-      "abstract": "Insect herbivores shape plant communities through effects on primary production, diversity, and species composition, yet their impact is highly context-dependent and generalizations remain difficult. Global change is now altering herbivore impact on plant communities through several pathways: by modifying herbivore communities and feeding activity, by changing plant resource quality and quantity for herbivores, and by altering top-down regulation by natural enemies. While warming and nitrogen enrichment are generally expected to strengthen herbivore impacts, elevated CO₂, intensive land use, pesticide application, and plant invasions are likely to weaken them, and drought effects remain particularly unpredictable. Quantifying these changes requires complementary observational and experimental approaches, which go beyond measuring damage to quantifying impact on plant productivity, diversity and species composition. Approaches to measuring impact include surveys along environmental gradients and historical re-surveys to herbivore exclusion experiments replicated across sites. We review what is known about how major global change drivers affect herbivore impact on plant communities, discuss a toolkit of approaches to quantify these effects, and identify key open questions and future directions for the field.",
-      "date": "2026-12-10",
-      "url": "https://doi.org/10.1016/j.cois.2026.101675",
-      "authors": [
-        "Kempel A",
-        "Allan E",
-        "Cappelli S"
-      ],
-      "venue": "Current opinion in insect science",
-      "provider": "Europe PMC",
-      "doi": "10.1016/j.cois.2026.101675",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Environment",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Environment",
-        "Biology"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:environmental"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "Approaches to measuring impact include surveys along environmental gradients and historical re-surveys to herbivore exclusion experiments replicated across sites.",
         "findings": "",
         "limitations": "",
         "why_it_matters": "",
