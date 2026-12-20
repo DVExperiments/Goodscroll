@@ -1,12 +1,12 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-20T12:40:27+00:00",
+  "updated_at": "2026-12-20T21:47:46+00:00",
   "items": 1600,
-  "new_records": 475,
-  "new_unique_vs_previous": 11,
+  "new_records": 474,
+  "new_unique_vs_previous": 0,
   "sources": {
     "OpenAlex": 12,
-    "Crossref": 88,
+    "Crossref": 87,
     "arXiv": 135,
     "Europe PMC": 240
   },
@@ -43,8 +43,8 @@
     "last_7_days": 1272,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 385,
-    "excluded_by_category_or_total_caps": 90,
+    "duplicate_or_replaced_candidates": 396,
+    "excluded_by_category_or_total_caps": 78,
     "classification_uncertain": 923,
     "without_explicit_findings": 1075,
     "by_primary_topic": {
@@ -72,63 +72,63 @@
         {
           "status": 200,
           "bytes": 727639,
-          "elapsed_ms": 539
+          "elapsed_ms": 878
         },
         {
           "status": 200,
           "bytes": 837474,
-          "elapsed_ms": 610
+          "elapsed_ms": 717
         },
         {
           "status": 200,
           "bytes": 721037,
-          "elapsed_ms": 583
+          "elapsed_ms": 639
         },
         {
           "status": 200,
           "bytes": 739512,
-          "elapsed_ms": 432
+          "elapsed_ms": 628
         },
         {
           "status": 200,
           "bytes": 694867,
-          "elapsed_ms": 563
+          "elapsed_ms": 660
         },
         {
           "status": 200,
           "bytes": 961275,
-          "elapsed_ms": 512
+          "elapsed_ms": 775
         },
         {
           "status": 200,
           "bytes": 808157,
-          "elapsed_ms": 523
+          "elapsed_ms": 699
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 88,
+      "accepted_before_dedup": 87,
       "requests": [
         {
           "status": 200,
           "bytes": 455891,
-          "elapsed_ms": 3729
+          "elapsed_ms": 762
         },
         {
           "status": 200,
           "bytes": 651726,
-          "elapsed_ms": 2745
+          "elapsed_ms": 807
         },
         {
           "status": 200,
           "bytes": 478104,
-          "elapsed_ms": 4207
+          "elapsed_ms": 659
         },
         {
           "status": 200,
-          "bytes": 241347,
-          "elapsed_ms": 4415
+          "bytes": 239328,
+          "elapsed_ms": 609
         }
       ],
       "error": null
@@ -139,17 +139,17 @@
         {
           "status": 200,
           "bytes": 119853,
-          "elapsed_ms": 359
+          "elapsed_ms": 378
         },
         {
           "status": 200,
           "bytes": 111338,
-          "elapsed_ms": 3361
+          "elapsed_ms": 280
         },
         {
           "status": 200,
           "bytes": 128894,
-          "elapsed_ms": 327
+          "elapsed_ms": 273
         }
       ],
       "error": null
@@ -160,22 +160,22 @@
         {
           "status": 200,
           "bytes": 493921,
-          "elapsed_ms": 1307
+          "elapsed_ms": 2341
         },
         {
           "status": 200,
           "bytes": 363961,
-          "elapsed_ms": 1220
+          "elapsed_ms": 1942
         },
         {
           "status": 200,
           "bytes": 347542,
-          "elapsed_ms": 1316
+          "elapsed_ms": 4943
         },
         {
           "status": 200,
           "bytes": 485128,
-          "elapsed_ms": 2001
+          "elapsed_ms": 1718
         }
       ],
       "error": null
