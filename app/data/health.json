@@ -1,23 +1,23 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-21T15:50:30+00:00",
+  "updated_at": "2026-12-22T00:50:57+00:00",
   "items": 1600,
-  "new_records": 482,
-  "new_unique_vs_previous": 163,
+  "new_records": 480,
+  "new_unique_vs_previous": 3,
   "sources": {
     "OpenAlex": 20,
-    "Crossref": 88,
+    "Crossref": 86,
     "arXiv": 135,
     "Europe PMC": 239
   },
   "errors": {},
   "fallback_retained": false,
   "by_category": {
+    "Medicine": 240,
     "Physics": 184,
     "Biology": 115,
     "Society": 86,
     "Unclassified": 240,
-    "Medicine": 240,
     "AI & Computing": 225,
     "Psychology": 165,
     "Neuroscience": 113,
@@ -37,22 +37,22 @@
     "with_abstract": 1600,
     "without_abstract": 0,
     "with_doi": 1282,
-    "with_open_access_indicator": 487,
-    "with_citation_metadata": 120,
+    "with_open_access_indicator": 488,
+    "with_citation_metadata": 121,
     "preprints": 315,
-    "last_7_days": 1394,
+    "last_7_days": 1328,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 242,
-    "excluded_by_category_or_total_caps": 240,
+    "duplicate_or_replaced_candidates": 394,
+    "excluded_by_category_or_total_caps": 86,
     "classification_uncertain": 950,
     "without_explicit_findings": 1098,
     "by_primary_topic": {
+      "Medicine": 240,
       "Physics": 184,
       "Biology": 115,
       "Society": 86,
       "Unclassified": 240,
-      "Medicine": 240,
       "AI & Computing": 225,
       "Psychology": 165,
       "Neuroscience": 113,
@@ -72,63 +72,63 @@
         {
           "status": 200,
           "bytes": 727638,
-          "elapsed_ms": 446
+          "elapsed_ms": 474
         },
         {
           "status": 200,
           "bytes": 846729,
-          "elapsed_ms": 611
+          "elapsed_ms": 256
         },
         {
           "status": 200,
-          "bytes": 721474,
-          "elapsed_ms": 591
+          "bytes": 721473,
+          "elapsed_ms": 317
         },
         {
           "status": 200,
           "bytes": 739594,
-          "elapsed_ms": 298
+          "elapsed_ms": 387
         },
         {
           "status": 200,
-          "bytes": 695489,
-          "elapsed_ms": 409
+          "bytes": 695488,
+          "elapsed_ms": 348
         },
         {
           "status": 200,
           "bytes": 926028,
-          "elapsed_ms": 725
+          "elapsed_ms": 335
         },
         {
           "status": 200,
-          "bytes": 792686,
-          "elapsed_ms": 439
+          "bytes": 792685,
+          "elapsed_ms": 295
         }
       ],
       "error": null
     },
     "Crossref": {
-      "accepted_before_dedup": 88,
+      "accepted_before_dedup": 86,
       "requests": [
         {
           "status": 200,
-          "bytes": 457499,
-          "elapsed_ms": 3587
+          "bytes": 463087,
+          "elapsed_ms": 4157
         },
         {
           "status": 200,
           "bytes": 651726,
-          "elapsed_ms": 2840
+          "elapsed_ms": 3000
         },
         {
           "status": 200,
-          "bytes": 474985,
-          "elapsed_ms": 6645
+          "bytes": 501575,
+          "elapsed_ms": 2670
         },
         {
           "status": 200,
-          "bytes": 239021,
-          "elapsed_ms": 3495
+          "bytes": 239937,
+          "elapsed_ms": 4003
         }
       ],
       "error": null
@@ -139,17 +139,17 @@
         {
           "status": 200,
           "bytes": 111886,
-          "elapsed_ms": 296
+          "elapsed_ms": 484
         },
         {
           "status": 200,
           "bytes": 110756,
-          "elapsed_ms": 272
+          "elapsed_ms": 187
         },
         {
           "status": 200,
           "bytes": 128302,
-          "elapsed_ms": 241
+          "elapsed_ms": 206
         }
       ],
       "error": null
@@ -160,22 +160,22 @@
         {
           "status": 200,
           "bytes": 781522,
-          "elapsed_ms": 1391
+          "elapsed_ms": 3471
         },
         {
           "status": 200,
           "bytes": 392328,
-          "elapsed_ms": 1860
+          "elapsed_ms": 2960
         },
         {
           "status": 200,
           "bytes": 602877,
-          "elapsed_ms": 1300
+          "elapsed_ms": 3090
         },
         {
           "status": 200,
-          "bytes": 340013,
-          "elapsed_ms": 1121
+          "bytes": 340109,
+          "elapsed_ms": 2597
         }
       ],
       "error": null

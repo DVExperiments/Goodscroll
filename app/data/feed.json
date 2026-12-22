@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "10.1108/lhs-07-2026-0160",
+      "title": "Who leads when no one is in control? A systems thinking approach to navigating complexity in European population health, conflict and hybrid crises.",
+      "abstract": "Purpose Conflict and hybrid threats can disrupt European population health beyond conventional emergencies. Cyber incidents, critical-infrastructure failures and displacement may simultaneously impede care, essential services and public confidence. This conceptual paper aims to examine how systems leadership may support preparedness when authority and resources are dispersed across organizations. Design/methodology/approach This conceptual synthesis draws on a Sciana Health Leaders Network workshop (Salzburg, 20 May 2026; 50 attendees, including Fellows from Cohorts 7 and 8) and selected literature on population health, systems leadership and crisis preparedness. German-centered presentations informed group and plenary discussions. The paper offers a conceptual interpretation, not an empirical evaluation or formally coded qualitative study. Findings Five interdependent population-health challenges - scarcity, continuity of care, hospital and wider system capacity, communication and civil-military-health cooperation - are considered through six cross-cutting leadership questions and the five elements of the convene and commit, look and learn, engage and energize, act with accountability and review and revise (CLEAR) framework for leading systems change. Their integration suggests priorities for accountable cross-sector coordination, ethical allocation of scarce resources, protection of overlooked populations, practiced interoperability and maintenance of public trust. Fostering individual and collective agency emerges as a leadership objective alongside institutional preparedness. Originality/value The paper connects population-health vulnerabilities, cross-cutting leadership questions and the CLEAR framework for leading systems change to inform preparedness across institutional boundaries. It offers a transparent conceptual synthesis for health service leaders rather than a new or empirically validated theory.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1108/lhs-07-2026-0160",
+      "authors": [
+        "Ries M",
+        "Ribeiro Pombo MH",
+        "Behan D",
+        "Welker A"
+      ],
+      "venue": "Leadership in health services (Bradford, England)",
+      "provider": "Europe PMC",
+      "doi": "10.1108/lhs-07-2026-0160",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": false,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine",
+        "Business"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:hospital"
+      ],
+      "explanation": {
+        "question": "This conceptual paper aims to examine how systems leadership may support preparedness when authority and resources are dispersed across organizations.",
+        "method": "",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Conceptual / theoretical",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain",
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
       "id": "10.1051/0004-6361/202660687",
       "title": "Euclid. XII. Refining input galaxy shape distributions for shear calibration simulations",
       "abstract": "The Euclid Wide Survey (EWS) will cover the majority of the extragalactic sky with a resolution similar to the Hubble Space Telescope. This unprecedented dataset will introduce a new era of precision cosmology. However, systematic effects need to be controlled better than ever. One of the sources of systematic uncertainties in weak gravitational lensing is biases introduced during the shear measurement. Determining these biases precisely allows for the calibration of cosmological measurements to within Euclid's required accuracy. The simulations that are used to determine such biases need to resemble the real observations. In this work, we aim to learn distributions of galaxy shape parameters from real Euclid data and use the new information to augment the morphological information in the Flagship galaxy mock catalog. The morphology was extracted using single and double- . We trained our pipeline on deep Euclid observations of a field with rich auxiliary data and then used it to simulate EWS-like data. The input morphological distributions were tuned such that the measured distributions in the image simulations resemble the measured distributions in the real data. In these simulations, we compare the multiplicative bias between the morphology from the Flagship catalog, the trained single- model fits to the real data, for which we used SourceXtractor++ morphology, and the trained double- morphology. We find that the image simulations with the updated morphology result in a percent-level change in the multiplicative shear bias compared to the original morphology from Flagship. This bias exceeds Euclid's tight error budget by a factor of five and underlines the need for this work. Furthermore, we study the sensitivity of the multiplicative bias to key morphological parameters and show that our approach satisfies the ellipticity requirements for the cosmology analysis with the first data release of Euclid.",
@@ -4162,6 +4213,187 @@
       },
       "quality_flags": [
         "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.4171/jems",
+      "title": "Journal of the European Mathematical Society",
+      "abstract": "L'Istituto per le Applicazioni del Calcolo \"Mauro Picone\" (IAC) si appresta nel 2017 a celebrare nel 2017 i novantanni della sua fondazione. L'articolo fa una breve storia dell'IAC e ricorda i successi del passato.",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.4171/jems",
+      "authors": [
+        "European Mathematical Society"
+      ],
+      "venue": "Journal of the European Mathematical Society",
+      "provider": "OpenAlex",
+      "doi": "10.4171/jems",
+      "publication_type": "Journal article / research work — verify review status",
+      "category": "Medicine",
+      "source_topics": [
+        "Arts and Humanities",
+        "Historical Studies and Socio-cultural Analysis",
+        "History and Theory of Mathematics",
+        "History of Science and Medicine"
+      ],
+      "open_access": true,
+      "references": [
+        "https://openalex.org/W32131910",
+        "https://openalex.org/W182704713",
+        "https://openalex.org/W593743086",
+        "https://openalex.org/W604933560",
+        "https://openalex.org/W829630891",
+        "https://openalex.org/W1029488735",
+        "https://openalex.org/W1516922439",
+        "https://openalex.org/W1537383557",
+        "https://openalex.org/W1555535055",
+        "https://openalex.org/W1568056205",
+        "https://openalex.org/W1600015713",
+        "https://openalex.org/W1604805935",
+        "https://openalex.org/W1637560799",
+        "https://openalex.org/W1677889546",
+        "https://openalex.org/W1968782046",
+        "https://openalex.org/W1969012995",
+        "https://openalex.org/W1973657941",
+        "https://openalex.org/W1984988419",
+        "https://openalex.org/W1992364005",
+        "https://openalex.org/W1992974193",
+        "https://openalex.org/W1993497195",
+        "https://openalex.org/W1996690797",
+        "https://openalex.org/W1998195517",
+        "https://openalex.org/W1998496931",
+        "https://openalex.org/W1999245913",
+        "https://openalex.org/W2006678186",
+        "https://openalex.org/W2010141925",
+        "https://openalex.org/W2018762986",
+        "https://openalex.org/W2019004573",
+        "https://openalex.org/W2023029052",
+        "https://openalex.org/W2025398465",
+        "https://openalex.org/W2028845750",
+        "https://openalex.org/W2030113972",
+        "https://openalex.org/W2035364928",
+        "https://openalex.org/W2043371182",
+        "https://openalex.org/W2048041714",
+        "https://openalex.org/W2053542589",
+        "https://openalex.org/W2054673836",
+        "https://openalex.org/W2059107770",
+        "https://openalex.org/W2061091809",
+        "https://openalex.org/W2061359008",
+        "https://openalex.org/W2064191127",
+        "https://openalex.org/W2072078658",
+        "https://openalex.org/W2073104694",
+        "https://openalex.org/W2076063813",
+        "https://openalex.org/W2077881080",
+        "https://openalex.org/W2080735280",
+        "https://openalex.org/W2094438284",
+        "https://openalex.org/W2098157460",
+        "https://openalex.org/W2102656746",
+        "https://openalex.org/W2106029719",
+        "https://openalex.org/W2109363337",
+        "https://openalex.org/W2129638195",
+        "https://openalex.org/W2130650797",
+        "https://openalex.org/W2131947874",
+        "https://openalex.org/W2148301044",
+        "https://openalex.org/W2169704717",
+        "https://openalex.org/W2339823458",
+        "https://openalex.org/W2611328865",
+        "https://openalex.org/W2963011881",
+        "https://openalex.org/W3137092842",
+        "https://openalex.org/W4230188286",
+        "https://openalex.org/W4232850500",
+        "https://openalex.org/W4247571494",
+        "https://openalex.org/W4248587518",
+        "https://openalex.org/W4250955649",
+        "https://openalex.org/W4291616406",
+        "https://openalex.org/W6983400460",
+        "https://openalex.org/W7156785924",
+        "https://openalex.org/W7205092803",
+        "https://openalex.org/W7248931489",
+        "https://openalex.org/W7249017384",
+        "https://openalex.org/W7249295306"
+      ],
+      "openalex_id": "https://openalex.org/W4207074258",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine",
+        "Design"
+      ],
+      "category_confidence": 0.5,
+      "classification_evidence": [
+        "source:history of science and medicine"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain",
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": true
+    },
+    {
+      "id": "10.1080/15548627.2026.2781165",
+      "title": "TM9SF3 inhibits autophagic degradation of RAC1 mediated by cargo receptor OPTN to promote colorectal cancer metastasis.",
+      "abstract": "RAC1 (Rac family small guanosine triphosphatase 1) is a well-characterized member of Ras-homologous family of guanosine triphosphatases (Rho GTPases) that functions as a molecular switch regulating various cellular processes, such as cell migration, cytoskeletal reorganization and inflammatory responses. However, the precise mechanism which underlies its autophagic degradation remains poorly understood. Here, we showed that TM9SF3 (transmembrane 9 superfamily member 3) depletion facilitated the selective autophagic degradation of RAC1, thereby suppressing colorectal cancer (CRC) metastasis. Clinically, TM9SF3 protein levels were significantly upregulated in CRC tissues compared to adjacent normal tissues, and their high expression correlated with poor prognosis. Functional assays demonstrated that TM9SF3 enhanced the metastatic potential of CRC cells both in vitro and in vivo , while concurrently inhibiting autophagic flux. Mechanistically, TM9SF3 knockdown increased the K63-linked ubiquitination of RAC1, a process that was regulated by the deubiquitinase OTUD7B (OTU deubiquitinase 7B). This modification facilitated the recognition of RAC1 by the autophagy receptor OPTN (optineurin) for selective degradation. Notably, TM9SF3 and RAC1 were highly co-expressed in CRC and could jointly predict patient prognosis. Overall, our findings identified a novel TM9SF3-OTUD7B-OPTN-RAC1 axis that drove CRC metastasis, which may provide promising therapeutic targets for metastatic CRC.",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.1080/15548627.2026.2781165",
+      "authors": [
+        "Liu Z",
+        "Cai Y",
+        "Tian S",
+        "Yao W",
+        "Ding Y",
+        "Tang D",
+        "Wang H",
+        "Chu Y"
+      ],
+      "venue": "Autophagy",
+      "provider": "Europe PMC",
+      "doi": "10.1080/15548627.2026.2781165",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": false,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine",
+        "Biology"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:patient"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "Overall, our findings identified a novel TM9SF3-OTUD7B-OPTN-RAC1 axis that drove CRC metastasis, which may provide promising therapeutic targets for metastatic CRC.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain"
       ],
       "evidence_label": "Publication record / review unverified",
       "has_abstract": true,
@@ -52352,57 +52584,6 @@
       "has_citation_metadata": false
     },
     {
-      "id": "10.4103/aam.aam_1035_26",
-      "title": "When Alcohol Burns: Corrosive Esophageal Injury from Illicit Country Liquor.",
-      "abstract": "Corrosive esophageal injuries from illicit alcohol consumption represent a significant public health challenge in developing countries. Country liquor, frequently adulterated with toxic substances and having extreme pH values, can cause severe gastrointestinal injuries. We report the case of a 34-year-old male blacksmith from suburban Pune, with a history of chronic country liquor consumption presented with jaundice, abdominal distension, vomiting, and melena. Laboratory investigations revealed severe thrombocytopenia, hyperbilirubinemia, electrolyte imbalance, and acute kidney injury. Ultrasonography showed liver parenchymal disease with mild ascites. Upper gastrointestinal endoscopy demonstrated extensive esophageal ulceration with whitish slough extending to the gastroesophageal junction, consistent with Zargar grade IIB corrosive injury and portal hypertensive gastropathy. The patient was managed conservatively but left the hospital against medical advice on day 5. This case highlights the severe esophageal complications associated with chronic country liquor consumption, emphasizing the need for increased public awareness, stringent regulation of illicit alcohol production, and early endoscopic evaluation in suspected cases.",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.4103/aam.aam_1035_26",
-      "authors": [
-        "Shivnitwar S",
-        "Gehlaut SS",
-        "Kanitkar S",
-        "Dhere I",
-        "Pardeshi A"
-      ],
-      "venue": "Annals of African medicine",
-      "provider": "Europe PMC",
-      "doi": "10.4103/aam.aam_1035_26",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:public health"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
       "id": "10.1177/15248399261515750",
       "title": "Understanding How Public Libraries Can Support Maternal and Infant Health: An Exploratory Qualitative Study With Public Library Practitioners Across the United States.",
       "abstract": "Infant and maternal health are strongly interconnected and provide a crucial foundation in early childhood for later health outcomes. Health promotion and education focused on infant and maternal health are important for building a healthy foundation and addressing the infant and maternal mortality crisis in the United States. Public libraries have begun to be recognized for their role in broader health education and promotion, but not much is known about any efforts related to infant and maternal health. This study uses a social-ecological model to provide initial insight into public libraries' infant and maternal health efforts through semi-structured virtual interviews with 12 public library practitioners from several states across the United States. The interviews, completed in 2023, revealed that the 12 libraries are offering a variety of infant and maternal health-related programs for expecting and new parents in their communities. Their efforts cross four of five social-ecological levels of health promotion influence, suggesting that the public libraries' programs could be having a positive impact on the health-related knowledge and behaviors of the individuals who participate. Implications for practice and research are offered, including that health organizations should consider public libraries an important part of their network for reaching expecting and new families and partner with them to expand their efforts.",
@@ -52583,114 +52764,6 @@
       "explanation": {
         "question": "",
         "method": "Participants were 585 men with obesity; 377 (64%) completed 24 months' follow-up.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1177/23800844261511610",
-      "title": "Trust, Trauma, and Toothaches: Exploring Dental Fear and Provider Trust among American Indian Adults.",
-      "abstract": "This qualitative study explored how lived experiences, dental care-related fear and anxiety, and trust in dental providers intersect with the utilization of dental care among American Indian (AI) adults living on or near the Pine Ridge Indian Reservation in South Dakota. Four focus groups were conducted in 2 community-based settings on the Pine Ridge Reservation. Group sizes ranged from 5 to 10 participants. A moderator guide was used. All sessions were recorded, transcribed verbatim, and analyzed using Atlas. ti. Coding was performed by a primary coder and through discussions with a team member during confirmatory analysis meetings. Both deductive and inductive coding approaches were employed, and community members were able to comment on the appropriate interpretations of the findings. Reported manifestations of dental care-related fear and anxiety were often rooted in past negative experiences with both providers and the oral health care system, including system-related delays in receiving care and limited communication about treatment options. A common theme was the lack of shared decision-making, with extractions often being perceived as the only treatment option offered. These experiences contribute to distrust in dental providers and avoidance of future care. Participants also noted that some providers lacked cultural sensitivity, which further deepened the sense of alienation and distrust within the community. Findings suggest that provider communication style, transparency, and cultural awareness are central to building trust and may mitigate fear in AI communities. Addressing the concerns reported in this study requires systemic changes in provider training and delivery models as well as a commitment to community-engaged and population-responsive care.Knowledge Transfer Statement:This study highlights the role of provider communication, transparency, and cultural sensitivity in reducing dental care-related fear and anxiety among American Indian adults. Understanding how negative experiences and systemic barriers contribute to distrust and avoidance of care, dental professionals and health systems can implement culturally responsive strategies that prioritize shared decision-making and patient engagement. This can inform provider training, care delivery models, and policy initiatives to improve oral health equity and access in these communities.",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.1177/23800844261511610",
-      "authors": [
-        "Tiwari T",
-        "Brega AG",
-        "Heaton B",
-        "Tranby E",
-        "Heaton LJ",
-        "Zacher T",
-        "Chanthavisouk P",
-        "Umuhire Girubuntu S"
-      ],
-      "venue": "JDR clinical and translational research",
-      "provider": "Europe PMC",
-      "doi": "10.1177/23800844261511610",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine",
-        "Society"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:patient"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "Participants also noted that some providers lacked cultural sensitivity, which further deepened the sense of alienation and distrust within the community.",
-        "findings": "Findings suggest that provider communication style, transparency, and cultural awareness are central to building trust and may mitigate fear in AI communities.",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": true,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1177/23800844261509585",
-      "title": "A Cohort Study of Caries Outcomes and Disparities in a Standardized Dental Care Program.",
-      "abstract": "Dental caries remains the most common chronic disease in children and adolescents in the United States and disproportionately affects low-income populations. Although multiple strategies to reduce disparities have been proposed, limited evidence exists on how specific dental care models influence oral health outcomes and inequities. This study evaluated whether a standardized, evidence-based, prevention-focused dental program reduces caries burden disparities in untreated decay and new decay among children and adolescents of differing insurance types. We conducted a retrospective longitudinal cohort study of 83,429 pediatric patients (0-18 y) enrolled in Willamette Dental Group in Oregon between 2014 and 2021, who were continuously enrolled for 39 mo and insured by either Medicaid (Oregon Health Plan [OHP]) or an employer-sponsored commercial plan (CP). Propensity score subclassification matching created 6 subclasses. Outcomes included untreated decay (prevalence and surface-level counts) and new decay (incidence and increment) assessed at 6-mo intervals. Generalized linear mixed-effects models evaluated longitudinal changes and disparities between groups. At baseline, untreated decay prevalence was higher among OHP than CP patients (31.2% vs. 21.4%). Both groups experienced rapid absolute reductions by 6 mo (14.3% vs. 9.5%) and further declines at 36 mo (8.3% vs. 5.4%). Estimated untreated decay decreased substantially and remained low over time. OHP patients had higher levels of new decay than CP patients (39% greater on average), but disparities between groups decreased for both untreated and new decay, with absolute reductions of 15.0% to 20.5% across subclasses. A standardized, prevention-focused dental care model was associated with improved oral health outcomes and reduced disparities between Medicaid and commercially insured pediatric patients. Standardized, risk-based, and equitable care delivery models may be effective strategies for improving pediatric oral health and advancing health equity.Knowledge Transfer Statement:The results of this study can be used by clinicians and policymakers when designing and modifying dental care programs to improve caries outcomes while reducing disparities between pediatric patients aged 0 to 18 y of different insurance types. The comprehensive, prevention-focused, and equitable program of care studied here offers a promising pathway for improving oral health and advancing equity at scale.",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.1177/23800844261509585",
-      "authors": [
-        "White JM",
-        "Cheng J",
-        "Liang S",
-        "Kottek AM",
-        "Gansky SA",
-        "Brandon R",
-        "Mullins J",
-        "Simmons K"
-      ],
-      "venue": "JDR clinical and translational research",
-      "provider": "Europe PMC",
-      "doi": "10.1177/23800844261509585",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:disease"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "We conducted a retrospective longitudinal cohort study of 83,429 pediatric patients (0-18 y) enrolled in Willamette Dental Group in Oregon between 2014 and 2021, who were continuously enrolled for 39 mo and insured by either Medicaid (Oregon Health Plan [OHP]) or an employer-sponsored commercial plan (CP).",
         "findings": "",
         "limitations": "",
         "why_it_matters": "",
