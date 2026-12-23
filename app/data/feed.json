@@ -3065,6 +3065,53 @@
       "has_citation_metadata": false
     },
     {
+      "id": "10.3311/ope.46512",
+      "title": "The Role of Civil Society in Adult Education",
+      "abstract": "Civil society organisations play a significant role in adult education. As in other sectors of the educational landscape, they are key players at national, regional and global levels in promoting and defending the right to lifelong learning. They give a voice to marginalised groups and ensure that adult education – which is often overlooked – is taken into account, for example in the SDG process. Furthermore, they are extremely important for the provision of non-formal and informal education programmes, thereby filling the significant gaps left by state and commercial providers. This text highlights the important role of non-governmental organisations. It also examines critical developments, particularly the ‘shrinking spaces’ with which non-state actors are confronted in an increasing number of countries around the world. However, this also concerns the worrying trend whereby, particularly in development cooperation, civil society actors find themselves in a precarious state of dependency on support from development partners, which can ultimately lead to a shift in which it is not civil society in the Global South but the major actors from the Global North who set the agenda. Examples from DVV International’s project work are used to illustrate this.",
+      "date": "2026-12-23",
+      "url": "https://doi.org/10.3311/ope.46512",
+      "authors": [
+        "Uwe Gartenschlaeger"
+      ],
+      "venue": "Opus et Educatio",
+      "provider": "Crossref",
+      "doi": "10.3311/ope.46512",
+      "publication_type": "Journal article — peer review not independently verified",
+      "category": "Society",
+      "source_topics": [],
+      "open_access": false,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Society"
+      ],
+      "category_confidence": 0.59,
+      "classification_evidence": [
+        "title:education",
+        "abstract:education"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
       "id": "10.1108/lhs-07-2026-0160",
       "title": "Who leads when no one is in control? A systems thinking approach to navigating complexity in European population health, conflict and hybrid crises.",
       "abstract": "Purpose Conflict and hybrid threats can disrupt European population health beyond conventional emergencies. Cyber incidents, critical-infrastructure failures and displacement may simultaneously impede care, essential services and public confidence. This conceptual paper aims to examine how systems leadership may support preparedness when authority and resources are dispersed across organizations. Design/methodology/approach This conceptual synthesis draws on a Sciana Health Leaders Network workshop (Salzburg, 20 May 2026; 50 attendees, including Fellows from Cohorts 7 and 8) and selected literature on population health, systems leadership and crisis preparedness. German-centered presentations informed group and plenary discussions. The paper offers a conceptual interpretation, not an empirical evaluation or formally coded qualitative study. Findings Five interdependent population-health challenges - scarcity, continuity of care, hospital and wider system capacity, communication and civil-military-health cooperation - are considered through six cross-cutting leadership questions and the five elements of the convene and commit, look and learn, engage and energize, act with accountability and review and revise (CLEAR) framework for leading systems change. Their integration suggests priorities for accountable cross-sector coordination, ethical allocation of scarce resources, protection of overlooked populations, practiced interoperability and maintenance of public trust. Fostering individual and collective agency emerges as a leadership objective alongside institutional preparedness. Originality/value The paper connects population-health vulnerabilities, cross-cutting leadership questions and the CLEAR framework for leading systems change to inform preparedness across institutional boundaries. It offers a transparent conceptual synthesis for health service leaders rather than a new or empirically validated theory.",
@@ -24118,6 +24165,813 @@
       "has_citation_metadata": false
     },
     {
+      "id": "10.1371/journal.pone.0364792",
+      "title": "Zfp719 is a transcription factor important for maintenance of hearing in mice.",
+      "abstract": "Zfp719 is a zinc finger transcription factor which, when mutated, results in hearing impairment in mice. Here we present our investigation of the electrophysiological, structural and transcriptional phenotypes in Zfp719tm1a mutant mice. Homozygotes have near-normal hearing at two weeks old, but lose sensitivity rapidly between two and three weeks, suggesting that while Zfp719 is not required for development, it is important for maintaining hearing. Heterozygous mice exhibit progressive hearing impairment for high frequencies at older ages. We observed damaged and degenerating outer hair cells from as early as three weeks old in homozygotes. We carried out bulk RNAseq at three ages and found one gene consistently misregulated, a long non-coding RNA specific to mice, Gm15083. A better understanding of the genes regulated by Zfp719 may shed light on genes and proteins important for maintaining hearing in humans.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1371/journal.pone.0364792",
+      "authors": [
+        "Chen J",
+        "Ingham NJ",
+        "Lachgar-Ruiz M",
+        "Boustani K",
+        "Lewis MA",
+        "Steel KP"
+      ],
+      "venue": "PloS one",
+      "provider": "Europe PMC",
+      "doi": "10.1371/journal.pone.0364792",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Unclassified",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [],
+      "category_confidence": 0,
+      "classification_evidence": [],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "We observed damaged and degenerating outer hair cells from as early as three weeks old in homozygotes.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1371/journal.pone.0364788",
+      "title": "Prevention of post-sphincterotomy bleeding during ERCP using a self-assembling peptide hemostatic gel.",
+      "abstract": "Bleeding is a recognized adverse event following sphincterotomy performed during endoscopic retrograde cholangiopancreatography. Despite advances in endoscopic management, it remains associated with substantial morbidity and occasional mortality. This study evaluated the efficacy and safety of prophylactic application of a novel self-assembling peptide hemostatic gel for preventing bleeding after endoscopic or precut sphincterotomy. This single-center observational, non-randomized study included 117 consecutive patients treated with PuraStat® during ERCP and a historical-control cohort of 140 patients undergoing ERCP without PuraStat®. The primary endpoint was delayed post-ERCP bleeding. Between-group comparisons were performed using Fisher's exact test, with odds ratios (ORs) and 95% confidence intervals (CIs). Exploratory Firth logistic regression and inverse probability of treatment weighting (IPTW) analyses were performed. Delayed bleeding occurred in 3/117 patients (2.6%) in the PuraStat® cohort and 9/140 (6.4%) in the historical-control cohort (OR 0.38, 95% CI 0.07-1.59; p = 0.234). Exploratory Frity penalized logistic regression analyses yielded estimates favoring PuraStat®, although the associations did not reach statistical significance. In the exploratory IPTW-adjusted analysis, PuraStat® use was associated with a lower estimated risk of delayed bleeding (RR 0.27, 95% CI 0.08-0.91; p = 0.034). No clinically relevant differences were observed in post-ERCP pancreatitis or cholangitis. PuraStat® demonstrated a favorable safety profile. Prophylactic PuraStat® application was associated with a numerically lower incidence of delayed post-ERCP bleeding, although the primary unadjusted comparison did not reach statistical significance. The statistically significant association observed in the exploratory IPTW-adjusted analysis should be interpreted cautiously given the observational design and the small number of bleeding events. Larger prospective multicenter randomized controlled trials are needed to establish the efficacy of prophylactic PuraStat® application.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1371/journal.pone.0364788",
+      "authors": [
+        "Hrabák P",
+        "Brůha R",
+        "Štěpánek L"
+      ],
+      "venue": "PloS one",
+      "provider": "Europe PMC",
+      "doi": "10.1371/journal.pone.0364788",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine",
+        "Business"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:patients"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "This single-center observational, non-randomized study included 117 consecutive patients treated with PuraStat® during ERCP and a historical-control cohort of 140 patients undergoing ERCP without PuraStat®.",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain",
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1371/journal.pone.0363126",
+      "title": "MFFR-Net: A lightweight global-local facial state recognition network for robust perception in complex industrial environments.",
+      "abstract": "Fatigue-oriented warning in coal mining environments requires reliable facial visual perception under complex conditions such as weak illumination, partial occlusion, dust interference, and unstable facial visibility. However, conventional facial expression recognition models often face difficulties in balancing recognition accuracy, robustness, and computational efficiency. To address this issue, this paper proposes MFFR-Net, a lightweight facial state recognition network for fatigue-oriented visual perception in complex industrial environments. The proposed framework integrates an MF-MobileNetV4 Encoder, a GC-Block, and a Decoupled Task Head. The MF-MobileNetV4 Encoder extracts multi-scale facial features with low computational cost, while the GC-Block refines facial representations through global context modeling when local regions are degraded or partially occluded. The Decoupled Task Head separates global facial state classification from local key region response learning, enabling the model to preserve holistic facial semantics and local cues from expression-sensitive regions such as the eyes and mouth. Experiments are conducted on RAF-DB, FERPlus, and a public Fatigue Dataset to evaluate general facial state recognition capability, fatigue-related facial state perception, inference efficiency, robustness under visual interference, and component effectiveness. The results show that MFFR-Net achieves 94.08% accuracy on RAF-DB, 94.21% accuracy on FERPlus, and 94.26% accuracy on the Fatigue Dataset, outperforming lightweight baseline models and several advanced facial state recognition methods. In addition, MFFR-Net maintains a compact structure with 5.12M parameters and achieves 351 FPS, demonstrating a favorable balance between recognition performance and computational efficiency. Robustness experiments further indicate that the model maintains stable performance under occlusion and low-illumination conditions. These findings suggest that MFFR-Net can provide an effective facial visual perception basis for fatigue-oriented warning applications in complex industrial environments.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1371/journal.pone.0363126",
+      "authors": [
+        "Xu L",
+        "Xu X",
+        "Zhang A",
+        "Feng D"
+      ],
+      "venue": "PloS one",
+      "provider": "Europe PMC",
+      "doi": "10.1371/journal.pone.0363126",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Unclassified",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [],
+      "category_confidence": 0,
+      "classification_evidence": [],
+      "explanation": {
+        "question": "",
+        "method": "Experiments are conducted on RAF-DB, FERPlus, and a public Fatigue Dataset to evaluate general facial state recognition capability, fatigue-related facial state perception, inference efficiency, robustness under visual interference, and component effectiveness.",
+        "findings": "The results show that MFFR-Net achieves 94.08% accuracy on RAF-DB, 94.21% accuracy on FERPlus, and 94.26% accuracy on the Fatigue Dataset, outperforming lightweight baseline models and several advanced facial state recognition methods.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1371/journal.pone.0352128",
+      "title": "Pseudo-RGB data transformation with deep-learning algorithms for improved Alzheimer's disease detection.",
+      "abstract": "Alzheimer's disease, a progressive neurodegenerative disorder in disability research, presents substantial challenges in early diagnosis. It is characterized by cognitive impairment, memory damage, and brain tissue loss, leading to increased disability in affected individuals. Neuroimaging, particularly magnetic resonance imaging (MRI), has significantly contributed to comprehending brain functions and disorders over the past few decades. However, the limited availability of diverse and large-scale datasets due to privacy concerns impedes progress. Deep learning methodologies, especially convolutional neural networks (CNNs), have demonstrated considerable potential in analyzing neuroimaging data for diagnosing Alzheimer's disease (AD), requiring substantial data to yield precise outcomes and mitigate overfitting issues. This study evaluates advanced data transformation techniques, including a novel pseudo-RGB transformation method for AD classification using brain MRI scans. Unlike conventional data augmentation that creates new samples through geometric transformations, our pseudo-RGB approach enriches feature representation by applying complementary intensity-based enhancements (CLAHE, unsharp masking, subtle sharpening) to create multi-channel inputs from single-channel MRI. We evaluated the process with multiple state-of-the-art deep-learning architectures. Our findings reveal that the proposed pseudo-RGB transformation method led to performance improvements. Specifically, mean test loss fell by 21.41%. Mean test accuracy rose from 94.18% to 96.20% (+2.02 percentage points, a 2.15% relative gain), and the gain was consistent across all five architectures (paired t-test, p = 0.003). While the pseudo-RGB method required a 14.95% increase in training time, the gain in accuracy underscores its effectiveness for Alzheimer's disease classification.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1371/journal.pone.0352128",
+      "authors": [
+        "Masud MA",
+        "Akter S",
+        "Sultana N",
+        "Hosen MB",
+        "Anannya M",
+        "Abu Yousuf M",
+        "Azad AKM",
+        "Alyami S"
+      ],
+      "venue": "PloS one",
+      "provider": "Europe PMC",
+      "doi": "10.1371/journal.pone.0352128",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine"
+      ],
+      "category_confidence": 0.59,
+      "classification_evidence": [
+        "title:disease",
+        "abstract:disease"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "We evaluated the process with multiple state-of-the-art deep-learning architectures.",
+        "findings": "While the pseudo-RGB method required a 14.95% increase in training time, the gain in accuracy underscores its effectiveness for Alzheimer's disease classification.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1371/journal.pone.0364780",
+      "title": "Why patients choose spinal manipulative therapy for low back pain: Insights from a qualitative study.",
+      "abstract": "Spinal manipulative therapy (SMT) is a safe and effective treatment for management of low back pain (LBP) and recommended in most international guidelines. SMT is described as any hands-on therapy directed towards the spine, which includes both manipulation and mobilization. It is unknown which patient preferences shape the choice for SMT for LBP in the Dutch healthcare setting. To gain insight into the preferences of Dutch patients shaping their choice for SMT for the treatment of their LBP. Using convenience sampling, adults (18+ years) who visited a chiropractor, osteopath, or manual therapist for their LBP were recruited and interviewed. Previously published literature, the Health Belief Model, and clinical expertise informed the topic guide. All interviews were voice recorded and transcribed verbatim. Thematic analysis was conducted using the six phases of reflexive thematic analysis as described by Braun and Clarke. In total, 14 adults were interviewed, and four themes were constructed: (1) I prefer a solution for my struggle; (2) I prefer an expert I trust; (3) I prefer a treatment in tune with what my body needs; and (4) I prefer an effect that outweighs the costs, risks, and inconveniences. When choosing SMT, patients valued its potential to relieve LBP, as well as the perceived expertise and relational qualities of the provider. SMT was chosen only when patients believed it aligned with their personal context and that its benefit outweighed the physical, financial, and logistical costs. Patient preferences for SMT did not act independently but interacted dynamically, with trust in the provider, perceived bodily needs, and the expectations of benefit influencing treatment choice. These insights can inform future research aimed at optimizing patient-centered care approaches in SMT.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1371/journal.pone.0364780",
+      "authors": [
+        "De la Ruelle LP",
+        "de Zoete A",
+        "Donker MH",
+        "Ostelo R",
+        "de Wit GA",
+        "Sevarts MJC",
+        "El Yahyaoui K",
+        "El Yahyaoui L"
+      ],
+      "venue": "PloS one",
+      "provider": "Europe PMC",
+      "doi": "10.1371/journal.pone.0364780",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine"
+      ],
+      "category_confidence": 0.59,
+      "classification_evidence": [
+        "title:patients",
+        "abstract:patient"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "In total, 14 adults were interviewed, and four themes were constructed: (1) I prefer a solution for my struggle; (2) I prefer an expert I trust; (3) I prefer a treatment in tune with what my body needs; and (4) I prefer an effect that outweighs the costs, risks, and inconveniences.",
+        "findings": "",
+        "limitations": "These insights can inform future research aimed at optimizing patient-centered care approaches in SMT.",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1371/journal.pone.0364744",
+      "title": "Cardiovascular health in two municipalities with contrasting drought exposure contexts in Guatemala's Dry Corridor: A cross-sectional study.",
+      "abstract": "Guatemala's Dry Corridor faces chronic drought, food insecurity, and limited health infrastructure, yet cardiovascular health (CVH) data in such climate-vulnerable settings are scarce. This study assessed CVH among adults, children and adolescents in two municipalities with contrasting historical drought classifications. We conducted a cross-sectional study using a two-stage cluster sampling design with probability proportional to size in Huité (municipality classified as having severe historical drought) and Tecpán (municipality classified as having low historical drought). Adult CVH was assessed using the American Heart Association's Life's Essential 8 (LE8) framework (eight components; score range 0-100). Children and adolescents aged 2-17 years were assessed using a five-component CVH score derived from selected LE8 metrics. Survey-weighted analyses accounted for clustering and stratification. Survey-weighted linear regression models compared adult CVH between municipalities with sequential adjustment for demographic, socioeconomic, household, and health-related factors. Among 1,072 adults with complete data, the mean CVH score was 67.4 (95% CI: 65.5-69.4). Adults in Huité had lower unadjusted scores than those in Tecpán (60.3 vs. 68.6; p = 0.004), primarily due to physical activity and blood glucose. The municipality difference remained similar after demographic and socioeconomic adjustment (β = -7.07; 95% CI: -13.1, -1.0) and was attenuated in the extended model (β = -4.73; 95% CI: -11.2, 1.8). Among 131 children and adolescents with complete five-component data, exploratory analyses showed higher scores in Huité than in Tecpán (80.9 vs. 70.4), although interpretation was limited by substantial component-level missingness. Adults in Huité had lower CVH scores than adults in Tecpán. These findings identify distinct CVH profiles and potential priorities for prevention in the two municipalities, while the exploratory pediatric findings highlight the need for more complete assessment in children and adolescents. Overall, the study highlights the importance of context-specific approaches to CVH in climate-vulnerable settings.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1371/journal.pone.0364744",
+      "authors": [
+        "Ramírez Varela A",
+        "Mejía-Grueso J",
+        "García-Sierra AM",
+        "Pinzón Ortiz JD",
+        "Urbina Moreno LA",
+        "Pinilla MJ",
+        "Ortiz L",
+        "Zayas L"
+      ],
+      "venue": "PloS one",
+      "provider": "Europe PMC",
+      "doi": "10.1371/journal.pone.0364744",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Environment",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Environment"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:climate"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "We conducted a cross-sectional study using a two-stage cluster sampling design with probability proportional to size in Huité (municipality classified as having severe historical drought) and Tecpán (municipality classified as having low historical drought).",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain",
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1186/s43556-026-00712-0",
+      "title": "Cardiometabolic disease: molecular networks, pathway-directed therapies, and precision care.",
+      "abstract": "Cardiometabolic disease (CMD) represents a multisystem continuum of interrelated metabolic abnormalities and associated organ disease. Within this continuum, obesity and type 2 diabetes mellitus may coexist and interact with atherosclerotic cardiovascular disease, heart failure, chronic kidney disease, and metabolic dysfunction-associated steatotic liver disease. Despite therapeutic advances, clinical management often remains organized around glucose-centric and organ-siloed models that may not adequately address shared pathophysiological mechanisms and competing organ risks. This review examines the molecular networks linking these conditions, with emphasis on insulin resistance, adipose tissue dysfunction, chronic low-grade inflammation, oxidative stress, mitochondrial dysfunction, atherogenic dyslipidemia, renin-angiotensin-aldosterone system (RAAS) overactivity, gut microbiome dysbiosis, and interorgan crosstalk. These pathways are discussed in relation to established and emerging interventions. Sodium-glucose cotransporter 2 inhibitors primarily address cardiorenal risk, whereas glucagon-like peptide-1 receptor agonists (GLP-1RAs) and dual glucose-dependent insulinotropic polypeptide/GLP-1 receptor agonists target incretin and adiposity pathways, with cardiovascular evidence varying by agent, population, and comparator. This review also evaluates lipid-lowering therapies targeting atherogenic lipoproteins, RAAS and mineralocorticoid receptor modulation, inflammation-targeted therapy, metabolic/bariatric surgery, physical activity, and dietary strategies. Treatment selection is discussed in relation to overlapping clinical profiles, organ risk, and outcomes demonstrated in specific populations, with attention to frailty and treatment burden. Clinical event evidence is distinguished from metabolic and histological responses, human mechanistic findings, and preclinical evidence. Emerging applications of microbiome research, multiomics, artificial intelligence, and precision nutrition are considered in relation to their current evidence, requirements for clinical use, and implementation barriers. This synthesis informs individualized cardiometabolic care and research priorities.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1186/s43556-026-00712-0",
+      "authors": [
+        "Wang C",
+        "Zhou F",
+        "Sun T",
+        "Liu L",
+        "Meng Y",
+        "Tian L"
+      ],
+      "venue": "Molecular biomedicine",
+      "provider": "Europe PMC",
+      "doi": "10.1186/s43556-026-00712-0",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine"
+      ],
+      "category_confidence": 0.59,
+      "classification_evidence": [
+        "title:disease",
+        "abstract:disease"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.2196/95734",
+      "title": "Examining the Current Landscape of Medical Advances in Popular Media and Exploring Opportunities for Impact: Protocol for a Mixed Methods Study.",
+      "abstract": "To explore the role of popular media in influencing public perceptions of biomedical sciences, 2 centers at the University of Southern California (USC) are investigating the intersection of scripted entertainment (including television and film) and medical advances (eg, clinical trials, precision medicine, AI, and biotechnology). The questions of interest are as follows: how are these topics portrayed in scripted entertainment? How do audiences respond? What opportunities exist to increase participation in research by leveraging this medium? In this paper, we describe a series of research projects that will examine the current landscape and identify opportunities for future investigation in this emerging field. We aim to understand the perspectives of entertainment industry leaders and medical experts on incorporating medical advances into film and television storylines; how frequently the topic is portrayed and in what types of shows; the attributes of the characters involved in clinical trial storylines and of the trials themselves; and the impact of targeted entertainment storylines on viewers' knowledge, attitudes, and behavior, specifically regarding clinical trial participation. We will conduct hour-long semistructured interviews with key opinion leaders and analyze transcripts using the constant comparative method to identify themes. We will search recent television and film scripts for terms related to the future of medicine. Counts will be analyzed by genre, viewership, and other variables. Using a sample of episodes and films that frequently mention clinical trials, we will conduct a systematic analysis of storylines to examine portrayals and then repeat the analysis on a subset of highly popular shows, based on Nielsen ratings. Finally, we will conduct a large, survey-based study on select clinical trial storylines to assess viewers' knowledge, attitudes, and behavior using standard and novel instruments. Studies were designed and funded in 2024. As of July 2026, they are at different stages of implementation. The interview study completed data collection with 19 participants in 2024, the frequency analysis study completed baseline data collection in 2025, the content analysis study began data collection in 2025, and the impact study collected data in 2026 from 550 individuals in each of 3 conditions. For all studies, analyses are expected to be completed in late 2026. Together, these studies will provide a robust set of analytical methods for exploring scripted television content, quantitative and qualitative descriptions of how medical advances have appeared in that content, and possible uses of popular media to garner public support for the biomedical sciences. These studies will also provide a framework for other researchers seeking to examine specific themes in scripted entertainment. Finally, our findings will highlight the challenges and opportunities of using entertainment media to inform audiences about medical advances and the importance of public participation in science.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.2196/95734",
+      "authors": [
+        "Orechwa AZ",
+        "Wolfe NE",
+        "Hoffman BL",
+        "Apaydin NK",
+        "Folb KL",
+        "Rogers AA",
+        "Watson-Currie EL",
+        "Jauriqui V"
+      ],
+      "venue": "JMIR research protocols",
+      "provider": "Europe PMC",
+      "doi": "10.2196/95734",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:clinical trial"
+      ],
+      "explanation": {
+        "question": "We aim to understand the perspectives of entertainment industry leaders and medical experts on incorporating medical advances into film and television storylines; how frequently the topic is portrayed and in what types of shows; the attributes of the characters involved in clinical trial storylines and of the trials themselves; and the impact of targeted entertainment storylines on viewers' knowledge, attitudes, and behavior, specifically regarding clinical trial participation.",
+        "method": "To explore the role of popular media in influencing public perceptions of biomedical sciences, 2 centers at the University of Southern California (USC) are investigating the intersection of scripted entertainment (including television and film) and medical advances (eg, clinical trials, precision medicine, AI, and biotechnology).",
+        "findings": "Finally, our findings will highlight the challenges and opportunities of using entertainment media to inform audiences about medical advances and the importance of public participation in science.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1371/journal.pone.0364811",
+      "title": "Community sport participation, social recognition, and psychosocial well-being among rural women in ethnic minority villages of Guizhou, China.",
+      "abstract": "Women's participation in community sport is widely assumed to generate positive social outcomes, yet the conditions under which participation becomes socially meaningful remain poorly understood, particularly in rural settings where conservative gender norms, rather than formal barriers, create social hesitation around women's competitive sport. An exploratory sequential mixed-methods design was employed in Miao and Dong villages in Guizhou, China. The qualitative strand, which combined semi-structured interviews with 30 tournament participants and 15 key informants with participant observation at more than ten events, served as the primary analytical component and informed questionnaire development. The questionnaire was then administered to 186 women to examine whether participation intensity was associated with four psychosocial outcome dimensions: personal well-being, standing within the family, voice in the community, and cultural confidence. The Auntie Basketball Tournament constituted a socially valued public occasion in which rural ethnic minority women represented their families and villages in open athletic competition, with active endorsement rather than criticism. Participation was collectively evaluated, positively affirmed, and framed as contributing to family and village honor, enabling modest but meaningful gains in everyday social standing, consultative voice, and confidence. Quantitative analyses found no significant associations between participation intensity and any outcome dimension (all p > 0.05); given restricted variance and a brief intensity measure, this null finding is interpreted cautiously. The four outcome dimensions were moderately to strongly intercorrelated (rs = 0.59-0.72) and showed a clear four-factor structure. Within this sample, psychosocial outcomes were unrelated to participation frequency or duration, a pattern consistent with the qualitative finding that benefits hinge on whether the sporting occasion is collectively endorsed and generates public recognition. Programs supporting rural women's psychosocial well-being should attend to the quality of social recognition surrounding participation, not only to participation rates.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1371/journal.pone.0364811",
+      "authors": [
+        "Cong J",
+        "Chen W",
+        "Liu P",
+        "Jiang Y",
+        "Yao L"
+      ],
+      "venue": "PloS one",
+      "provider": "Europe PMC",
+      "doi": "10.1371/journal.pone.0364811",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Society",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Society"
+      ],
+      "category_confidence": 0.59,
+      "classification_evidence": [
+        "title:community",
+        "abstract:community"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "The qualitative strand, which combined semi-structured interviews with 30 tournament participants and 15 key informants with participant observation at more than ten events, served as the primary analytical component and informed questionnaire development.",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1039/d6ra11794e",
+      "title": "Performance and mechanism of magnetic sludge biochar activating peroxydisulfate for the degradation of diclofenac sodium in water.",
+      "abstract": "Magnetic sludge-derived biochar (Fe3O4@BC, MBC) was prepared from activated sludge collected from a municipal wastewater treatment plant by ball milling followed by pyrolysis and used to activate peroxydisulfate (PDS) for the degradation of diclofenac sodium (DCF) in water. Under the optimized conditions (pH 3, 35 °C, a nominal Fe3O4-to-sludge mass ratio of 1 : 4, 0.3 g L-1 MBC, and 0.4 g L-1 PDS), the MBC1 : 4/PDS system achieved 98% DCF removal within 5 h at an initial DCF concentration of 40 mg L-1. Among the coexisting anions tested, H2PO4- exerted the strongest inhibitory effect. After three reuse cycles, DCF removal remained at approximately 60%, indicating that the catalyst retained partial activity upon reuse. Physicochemical characterization, crystallographic analysis, electron paramagnetic resonance (EPR) spectroscopy, and quenching experiments suggested that both radical and non-radical pathways contributed to DCF degradation, involving SO4˙-, ·OH, O2˙-, and 1O2. These findings highlight the potential of sludge-derived magnetic biochar as a PDS activator for DCF removal from water.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1039/d6ra11794e",
+      "authors": [
+        "Chi N",
+        "Luo Y",
+        "Yang Z",
+        "Li Y",
+        "Lin L"
+      ],
+      "venue": "RSC advances",
+      "provider": "Europe PMC",
+      "doi": "10.1039/d6ra11794e",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Unclassified",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [],
+      "category_confidence": 0,
+      "classification_evidence": [],
+      "explanation": {
+        "question": "",
+        "method": "Physicochemical characterization, crystallographic analysis, electron paramagnetic resonance (EPR) spectroscopy, and quenching experiments suggested that both radical and non-radical pathways contributed to DCF degradation, involving SO4˙-, ·OH, O2˙-, and 1O2.",
+        "findings": "Under the optimized conditions (pH 3, 35 °C, a nominal Fe3O4-to-sludge mass ratio of 1 : 4, 0.3 g L-1 MBC, and 0.4 g L-1 PDS), the MBC1 : 4/PDS system achieved 98% DCF removal within 5 h at an initial DCF concentration of 40 mg L-1.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1039/d6ra10817b",
+      "title": "Mechanistic and kinetic investigation of propoxur degradation by hydroxyl radicals in the gas and aqueous phases.",
+      "abstract": "Propoxur (PROP) is a widely used carbamate pesticide whose environmental transformation by hydroxyl radicals (HO˙) remains poorly understood at the molecular level. In this study, quantum chemical calculations were performed at the M06-2X/6-311++G(d,p) level of theory to determine the reaction mechanisms, kinetics, and subsequent transformation pathways of PROP initiated by HO˙ in the gas and aqueous phases. The calculated reaction kinetics revealed distinct phase-dependent reactivity and reaction-site selectivity. In the gas phase, the overall rate constant calculated using transition state theory (TST) with the Eckart tunneling correction was 2.8 × 1010 M-1 s-1, with hydrogen abstraction from the C3 and C10 positions and radical addition at C6 identified as the predominant reaction pathways. Using an assumed atmospheric HO˙ concentration of 2.59 × 10-15 M, the predicted gas-phase lifetime increased from approximately 1.28 to 5.64 h over 253-323 K. In water, the overall rate constant was 1.7 × 109 M-1 s-1, with radical addition serving as the predominant reaction mechanism and C8, C4, C6, C3, and C10 identified as the principal reactive sites. The calculated aqueous rate constant was lower than the available experimental values, with kcalc/kexp ratios of 0.2, while providing mechanistic insight into the relative contributions of the individual reaction pathways. Subsequent reactions revealed a more diverse aqueous degradation network dominated by successive HO˙-mediated hydroxylation and oxidation steps. At the HO˙ concentrations of 10-18-10-15 M, the calculated lifetimes with respect to HO˙ reaction were 1.79 × 10-2-1.97 × 10-2 years at 10-15 M and 17.9-19.7 years at 10-18 M over the investigated temperature range. Predictions indicated a tendency toward reduced toxicity upon oxidation, although some transformation products may still pose ecological concerns. These findings provide molecular-level insight into the environmental fate of PROP and demonstrate that its HO˙-initiated transformation is strongly dependent on reaction phase, reactive site, and HO˙ concentration.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1039/d6ra10817b",
+      "authors": [
+        "Thuy NT",
+        "Trung NQ",
+        "Hoa NT",
+        "Nam PC",
+        "Mechler A",
+        "Vo QV"
+      ],
+      "venue": "RSC advances",
+      "provider": "Europe PMC",
+      "doi": "10.1039/d6ra10817b",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Environment",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Environment",
+        "Physics"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:environmental"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain",
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1186/s44342-026-00098-z",
+      "title": "Immunoinformatics and molecular dynamics-based design of a multi-epitope vaccine targeting conserved spike epitopes shared by SARS-CoV-2, BatCoV RaTG13, and pangolin coronavirus.",
+      "abstract": "The continued emergence of SARS-CoV-2 variants and the persistence of related coronaviruses in animal reservoirs highlight the need for vaccines capable of eliciting broader protective immune responses. Closely related sarbecoviruses, including BatCoV RaTG13 and pangolin coronavirus (pangolin-CoV), share conserved regions within their spike proteins that may serve as targets for cross-protective vaccine design. This study employed an immunoinformatics-based approach to design a multi-epitope vaccine targeting conserved spike regions shared among these three coronaviruses. Cytotoxic T-lymphocyte, helper T-lymphocyte, and B-cell epitopes were predicted and screened for antigenicity, allergenicity, and toxicity before being assembled into a 270-amino-acid vaccine construct using linkers and adjuvants. Structural modelling, refinement, and validation indicated favorable stereochemical properties, although AlphaFold3 confidence metrics revealed substantial uncertainty in the predicted tertiary structure. Molecular docking predicted interactions between the vaccine construct and TLR3 and TLR4, with lowest weighted ClusPro docking scores of - 1197.3 and - 1105.1, respectively. A single 100-ns molecular dynamics simulation of the TLR3 complex revealed persistent interface contacts but no clear convergence, with mean complex RMSD values of 0.511 nm over 0-100 ns and 0.681 nm over 80-100 ns. Immune simulation following three doses predicted increasing IgM and IgG1 levels, expansion of B and helper T cells, and a Th1-skewed cytokine profile. Codon optimization and in silico cloning indicated codon-usage compatibility with Escherichia coli. Collectively, these findings identify a computationally prioritized multi-epitope vaccine candidate targeting conserved spike regions shared among the three investigated coronaviruses. Its potential breadth against more divergent sarbecoviruses remains unexplored, and experimental validation is required to establish its immunogenicity, safety, and protective efficacy.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1186/s44342-026-00098-z",
+      "authors": [
+        "Ansah EO",
+        "Fosu K",
+        "Yentumi JA",
+        "Agyirifo DS",
+        "Kodom EY"
+      ],
+      "venue": "Genomics & informatics",
+      "provider": "Europe PMC",
+      "doi": "10.1186/s44342-026-00098-z",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine"
+      ],
+      "category_confidence": 0.59,
+      "classification_evidence": [
+        "title:vaccine",
+        "abstract:vaccine"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "A single 100-ns molecular dynamics simulation of the TLR3 complex revealed persistent interface contacts but no clear convergence, with mean complex RMSD values of 0.511 nm over 0-100 ns and 0.681 nm over 80-100 ns.",
+        "findings": "",
+        "limitations": "Structural modelling, refinement, and validation indicated favorable stereochemical properties, although AlphaFold3 confidence metrics revealed substantial uncertainty in the predicted tertiary structure.",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1186/s13321-026-01370-8",
+      "title": "Exploring multi-objective trade-offs in reference compound selection for validation studies of toxicity assays.",
+      "abstract": "In chemical safety assessment, validation studies rely on reference compound sets to evaluate the applicability of alternative methods prior to regulatory acceptance. These sets are expected to cover multiple aspects, including chemical structure, physicochemical properties, and toxicity profiles. In practice, however, trade-offs among these aspects are typically addressed through expert judgment, making them difficult to examine quantitatively. Here, we formulate reference compound selection for toxicity-assay validation as a multi-objective design problem. We define three interpretable objectives representing structural, physicochemical, and toxicity diversity and use a genetic algorithm (GA) to search the combinatorial design space and identify Pareto-front sets representing different trade-offs. As case studies, expert-selected reference sets from existing JaCVAM validation studies were matched to larger assay-specific candidate pools. Expert-selected, randomly sampled, and GA-generated sets of the same size were compared using common objective definitions. The three types of sets occupied distinct regions of the objective space and exhibited different combinations of diversity. In a separate held-out-set analysis using a common machine-learning procedure, evaluation metrics differed among GA-generated Pareto-front sets, intermediate sets sampled during the GA search, and randomly sampled sets, indicating that observed evaluation outcomes varied across held-out-set compositions in this workflow. These results show that reference compound selection can be examined quantitatively as a component of validation design. This formulation does not identify a single best set or recommend a set for regulatory use; it is intended to complement assay-specific scientific and regulatory judgment. Scientific contribution This study formulates the selection of reference compound sets for toxicity-assay validation as a multi-objective optimization problem, making the trade-offs implicit in expert-led selection explicit and quantitatively examinable. Unlike prior evaluation-design work focused on partitioning given datasets, it examines which compounds should constitute the reference set. The analysis shows that alternative reference sets can be associated with different observed evaluation outcomes, highlighting reference-set composition as an important component of validation design.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1186/s13321-026-01370-8",
+      "authors": [
+        "Ohto Y",
+        "Yoshikai Y",
+        "Fujimoto H",
+        "Sato K",
+        "Kusuhara H",
+        "Mizuno T"
+      ],
+      "venue": "Journal of cheminformatics",
+      "provider": "Europe PMC",
+      "doi": "10.1186/s13321-026-01370-8",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Unclassified",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [],
+      "category_confidence": 0,
+      "classification_evidence": [],
+      "explanation": {
+        "question": "Scientific contribution This study formulates the selection of reference compound sets for toxicity-assay validation as a multi-objective optimization problem, making the trade-offs implicit in expert-led selection explicit and quantitatively examinable.",
+        "method": "",
+        "findings": "These results show that reference compound selection can be examined quantitatively as a component of validation design.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1186/s13010-026-00248-9",
+      "title": "Mingei as a philosophy of ordinary care: embodiment, craft, and relationality in family medicine.",
+      "abstract": "Modern medicine often accords prestige to novelty, specialization, and technological sophistication, while the ordinary practices that sustain care remain less visible. Family medicine, care ethics, phenomenology, and craft studies have each described contextual, relational, embodied, or iterative practice, but the material role of objects, hands, places, and repeated use in the making of care remains comparatively underdeveloped. This Comment turns to mingei, the Japanese folk-craft philosophy associated with Soetsu Yanagi, as a critical lens for reconsidering ordinary care. It argues that care should be understood not only as moral intention or interpersonal relationship, but also as a materially mediated, embodied, and practically fitted activity. Four intentionally overlapping dimensions are developed: embodiment, handwork, kurashi, and relational altruism. They are distinguished as phenomenological, practical, socio-material, and ethical registers of care. The discussion places mingei in dialogue with care ethics, including relational understandings of the self, responsiveness beyond rigid rule application, and a care ethos attentive to material worlds. Beauty is reconsidered as situated fit rather than decoration. A previously published community-based participatory project involving a small mobile yatai in a Tokyo shitamachi neighborhood illustrates how an object can participate in configuring encounters and allowing needs to become articulable before they are translated into clinical categories. The argument also addresses the risks of anonymity, hierarchy, performative demands, romanticizing tradition, and aestheticizing invisible care labor. A mingei-informed philosophy does not ask medicine to imitate folk craft or reject technology. It asks how clinical tools, spaces, judgments, and relationships shape a care ethos and whether they become useful within a patient's kurashi. This is an interpretive proposal rather than an empirically validated model of care.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1186/s13010-026-00248-9",
+      "authors": [
+        "Son D"
+      ],
+      "venue": "Philosophy, ethics, and humanities in medicine : PEHM",
+      "provider": "Europe PMC",
+      "doi": "10.1186/s13010-026-00248-9",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine",
+        "Society"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:patient"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain",
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1186/s12961-026-01570-6",
+      "title": "Outpatient clinic-based learning health systems: a practice-based case study.",
+      "abstract": "Learning health systems (LHS) are cyclical models integrating research methodology and clinical care to synthesize and implement research findings into healthcare. Leveraging our partnership experience between a Canadian network of outpatient speciality concussion clinics (360 Concussion Care), a leading academic research institute (Children's Hospital of Eastern Ontario Research Institute) and embedded comparative effectiveness research (TRANSCENDENT Concussion Research Program) we discuss practical considerations for design and feasibility of LHS implementation at the outpatient clinic level using the LHS Action Framework model. This model employs the metaphor of an engine, identifying \"fuels and accelerants\" and \"moderators and brakes\" to LHS function. With this in view, we outline the benefits and challenges we have experienced with inter-institutional LHS partnership, as well as examples in practice. We also include experience-based recommendations such as proactive integration of research-grade data collection elements, tools and templates into streamlined electronic medical records and involvement of a community advisory committee of patient advocates throughout the LHS cycle.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1186/s12961-026-01570-6",
+      "authors": [
+        "Zemek R",
+        "Albrecht L",
+        "Lavis JN",
+        "Webster RJ",
+        "Johnston S",
+        "Lamoureux M"
+      ],
+      "venue": "Health research policy and systems",
+      "provider": "Europe PMC",
+      "doi": "10.1186/s12961-026-01570-6",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine",
+        "Society"
+      ],
+      "category_confidence": 0.39,
+      "classification_evidence": [
+        "abstract:healthcare"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "category_uncertain",
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
+      "id": "10.1186/s12886-026-05603-0",
+      "title": "Diabetic retinopathy screening, follow-up, and treatment outcomes among uninsured patients at a student-run free clinic in Texas.",
+      "abstract": "Access to diabetic retinopathy (DR) screening does not ensure specialty care for uninsured patients. We evaluated a student-led screening-to-treatment pathway with retina fellow-guided referrals at St. Vincent's Student-Run Free Clinic (Galveston, TX). We retrospectively reviewed 112 patients screened from July 2023 to September 2025, with subsequent retina visits available through May 2026. Fundus photographs and visual acuity obtained by medical students guided referrals; screening, evaluation, and treatment were co-located, centrally scheduled, and provided without direct patient cost. Of 112 screened patients (mean age 52.9 years; 64.3% Hispanic; mean A1c 8.3%), 79 (70.5%) were referred and 60/79 (75.9%) attended. Among attendees, 27/60 (45.0%) had DR, including 10/27 (37.0%) with severe nonproliferative or proliferative DR; 50/60 (83.3%) had other ocular diagnoses. Eleven of 27 DR patients received intravitreal injections and/or panretinal photocoagulation, including all six with proliferative DR. Follow-up was attended by 16/27 patients with DR. Among 28 eyes from 15 patients with available follow-up acuity, 21 (75.0%) improved by at least one Snellen line. This coordinated, no-cost pathway connected uninsured patients with specialty care and documented visual improvement in an evaluable subset, although treatment-specific causality cannot be established.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.1186/s12886-026-05603-0",
+      "authors": [
+        "Asad A",
+        "Nanduri RS",
+        "Fowler Z",
+        "Dalley N",
+        "Syar P",
+        "Farag A",
+        "Adebayo A"
+      ],
+      "venue": "BMC ophthalmology",
+      "provider": "Europe PMC",
+      "doi": "10.1186/s12886-026-05603-0",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "Medicine",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "Medicine"
+      ],
+      "category_confidence": 0.59,
+      "classification_evidence": [
+        "title:patients",
+        "abstract:patients"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "We retrospectively reviewed 112 patients screened from July 2023 to September 2025, with subsequent retina visits available through May 2026.",
+        "findings": "Among 28 eyes from 15 patients with available follow-up acuity, 21 (75.0%) improved by at least one Snellen line.",
+        "limitations": "",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": true,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
       "id": "10.1051/0004-6361/202660687",
       "title": "Euclid. XII. Refining input galaxy shape distributions for shear calibration simulations",
       "abstract": "The Euclid Wide Survey (EWS) will cover the majority of the extragalactic sky with a resolution similar to the Hubble Space Telescope. This unprecedented dataset will introduce a new era of precision cosmology. However, systematic effects need to be controlled better than ever. One of the sources of systematic uncertainties in weak gravitational lensing is biases introduced during the shear measurement. Determining these biases precisely allows for the calibration of cosmological measurements to within Euclid's required accuracy. The simulations that are used to determine such biases need to resemble the real observations. In this work, we aim to learn distributions of galaxy shape parameters from real Euclid data and use the new information to augment the morphological information in the Flagship galaxy mock catalog. The morphology was extracted using single and double- . We trained our pipeline on deep Euclid observations of a field with rich auxiliary data and then used it to simulate EWS-like data. The input morphological distributions were tuned such that the measured distributions in the image simulations resemble the measured distributions in the real data. In these simulations, we compare the multiplicative bias between the morphology from the Flagship catalog, the trained single- model fits to the real data, for which we used SourceXtractor++ morphology, and the trained double- morphology. We find that the image simulations with the updated morphology result in a percent-level change in the multiplicative shear bias compared to the original morphology from Flagship. This bias exceeds Euclid's tight error budget by a factor of five and underlines the need for this work. Furthermore, we study the sensitivity of the multiplicative bias to key morphological parameters and show that our approach satisfies the ellipticity requirements for the cosmology analysis with the first data release of Euclid.",
@@ -39553,6 +40407,53 @@
       "has_citation_metadata": false
     },
     {
+      "id": "10.1136/bmjopen-2026-125368",
+      "title": "Em-dash frequency in medRxiv preprints at the dawn of the large language model era: a preregistered cross-sectional study.",
+      "abstract": "To measure whether em-dash use in the Discussion sections of medRxiv preprints changed after the release of ChatGPT, as a population-level signal of large language model (LLM)-assisted writing. Preregistered cross-sectional study (Open Science Framework HFT8C) of a complete full-text corpus, with a pre/post exposure defined by the release of ChatGPT. All first-version medRxiv preprints available as full-text Extensible Markup Language (XML) from the official medRxiv Text and Data Mining resource. 69 632 first-version preprints deposited from 2020 through 2025 with an extractable Discussion section of at least 500 characters (unit of analysis, the preprint). The primary outcome was the presence of at least one em-dash (Unicode U+2014) in the Discussion. The absolute change in prevalence between the pre-ChatGPT (before 30 November 2022) and post-ChatGPT eras was estimated with logistic regression, with SEs clustered by first author. Six supporting analyses, six sensitivity analyses and two falsification tests were prespecified. Em-dash prevalence rose from 4.23% (1368/32 324) before ChatGPT to 11.58% (4322/37 308) afterwards, an absolute increase of 7.35 percentage points (95% CI 6.94 to 7.77; OR 2.96, 95% CI 2.77 to 3.17). The rise was gradual rather than immediate, remaining near 4% through 2023, reaching 8.0% in 2024 and 20.3% in 2025. It was robust across sensitivity analyses (7.35-7.60 percentage points), was absent in a placebo pre-period split and in boilerplate sections and was paralleled by independent LLM-associated lexical markers. Em-dash use in medRxiv Discussion sections increased substantially, with a timing consistent with the growing use of generative artificial intelligence writing tools. The marker is informative at the population level but cannot establish LLM use in any individual manuscript, nor causation.",
+      "date": "2026-12-21",
+      "url": "https://doi.org/10.1136/bmjopen-2026-125368",
+      "authors": [
+        "Czuma P"
+      ],
+      "venue": "BMJ open",
+      "provider": "Europe PMC",
+      "doi": "10.1136/bmjopen-2026-125368",
+      "publication_type": "Biomedical record — verify article type and peer review",
+      "category": "AI & Computing",
+      "source_topics": [],
+      "open_access": true,
+      "references": [],
+      "openalex_id": "",
+      "summary_basis": "abstract_metadata_only",
+      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
+      "topics": [
+        "AI & Computing"
+      ],
+      "category_confidence": 0.77,
+      "classification_evidence": [
+        "title:large language model",
+        "abstract:large language model"
+      ],
+      "explanation": {
+        "question": "",
+        "method": "",
+        "findings": "",
+        "limitations": "The marker is informative at the population level but cannot establish LLM use in any individual manuscript, nor causation.",
+        "why_it_matters": "",
+        "basis": "extractive_abstract",
+        "has_explicit_findings": false,
+        "study_design_hint": "Evidence type not independently verified",
+        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
+      },
+      "quality_flags": [
+        "findings_not_explicit_in_abstract"
+      ],
+      "evidence_label": "Publication record / review unverified",
+      "has_abstract": true,
+      "has_doi": true,
+      "has_citation_metadata": false
+    },
+    {
       "id": "10.1182/bloodadvances.2026021862",
       "title": "Measles Prevention in Hematological Malignancy and Cellular Therapy Patients: A FAQ Style Joint Clinical Guidance by ASH and ASTCT.",
       "abstract": "Measles, a highly contagious vaccine-preventable viral illness, has resurged in the United States amid declining vaccination rates, despite extensive evidence supporting the safety and efficacy of the measles, mumps, and rubella (MMR) vaccine. Recent outbreaks and projections of potential re-endemicity underscore renewed public health risk. Patients with hematologic malignancies and recipients of immunotherapy or hematopoietic cell transplantation are particularly vulnerable to severe outcomes from measles, including death, due to immunosuppression, impaired vaccine responses, and ineligibility for vaccination. Clinical diagnosis in this population may be challenging, as classic manifestations can be absent. In this context, herd immunity is critical to protect these high-risk groups. This joint guidance from the American Society of Hematology and the American Society for Transplantation and Cellular Therapies provides clinician-focused recommendations in a question-and-answer format, synthesizing available cohort data and expert consensus to support prevention, diagnosis, and management of measles in immunocompromised patients.",
@@ -54069,59 +54970,6 @@
       "has_citation_metadata": false
     },
     {
-      "id": "10.1017/jme.2026.10323",
-      "title": "Luxturna: Financing the Development of a Gene Therapy.",
-      "abstract": "This case study traces the development and commercialization of Luxturna (voretigene neparvovec), the first FDA-approved gene therapy for an inherited disorder, from its origins as a publicly and charitably funded academic project to its acquisition by two multinational pharmaceutical companies. Drawing on grant records, SEC filings, FOIA requests, and interviews, the study shows that the foundational science - from the 1993 discovery of the RPE65 gene through early clinical trials - was financed almost entirely by the NIH and charities. Clinical trial costs were modest, estimated at $4.7-$6.2 million for the pivotal 31-patient Phase 3 trial. In 2013, the Children's Hospital of Philadelphia (CHOP) created Spark Therapeutics to commercialize Luxturna and other gene therapies. Spark priced treatment of both eyes at $850,000 in the US, licensed non-US sales to Novartis, and was acquired by Roche in 2019 for $4.8 billion. CHOP turned its $32.5 million investment into more than $700 million, while Spark's executives and shareholders realized hundreds of millions more. Global access remains uneven, with patients in low- and middle-income countries largely excluded. The study concludes by asking whether CHOP might have structured commercialization differently - through non-exclusive licensing, retained regulatory exclusivities, and negotiated access conditions - to achieve more equitable access.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.1017/jme.2026.10323",
-      "authors": [
-        "Love JP",
-        "Schouten A",
-        "Cassedy C",
-        "Ardizzone K",
-        "Gil Abinader L",
-        "Ress M",
-        "Kulasabanathan K"
-      ],
-      "venue": "The Journal of law, medicine & ethics : a journal of the American Society of Law, Medicine & Ethics",
-      "provider": "Europe PMC",
-      "doi": "10.1017/jme.2026.10323",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:clinical trial"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "Drawing on grant records, SEC filings, FOIA requests, and interviews, the study shows that the foundational science - from the 1993 discovery of the RPE65 gene through early clinical trials - was financed almost entirely by the NIH and charities.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
       "id": "10.1111/1365-2656.70417",
       "title": "Climatic impacts on subnivean mammal communities.",
       "abstract": "Wintertime mild spells in snow-covered ecosystems are increasingly common, with melt-freeze cycles in the snowpack having potentially detrimental effects on subnivean biota. Yet, methodological constraints have so far hampered in situ investigations of the impacts of such events. We asked how mild-spell-driven snow quality changes affect the population dynamics of functionally different subnivean mammals. We hypothesized that herbivorous rodents, using energy to dig tunnels and access potentially ice-locked food, would be more affected than insectivorous shrews or predatory mustelids. We used a spatially extensive, multiannual camera-trapping programme across three different Norwegian ecosystems differing in snowpack characteristics (tundra, subarctic birch forest, evergreen boreal forest). The programme spanned 10 years, providing small mammal community data at a weekly temporal scale throughout the year. We quantified snow conditions using in situ observations of snowpack quality from camera trap images and site-level snow structure modelling based on the Crocus framework. We combined these data through dynamic occupancy models, assessing the impacts of mild spells on local mid-winter extinction probability in lemmings, voles and shrews. Across the ecosystems, we found a high frequency of mild spells that reach the snowpack base, exposing subnivean mammals to mild spells almost annually during mid-winter. The snow simulations and observations matched best in tundra-where calibration data and a dense weather station network aided tuning-highlighting the importance of such data for successful snow modelling. The mild-spell-related changes of snow led, in turn, to an increase in local extinctions in voles and shrews in the subarctic birch forest that included an inland-coast climate gradient. Our study highlights several avenues for improving analyses of camera trap data to further unravel the effect of snow conditions on small mammal communities. The projected increase of mild-spell frequency makes it essential to better understand their consequences for subnivean biota, in particular the different mechanisms that affect the different functional groups.",
@@ -54223,62 +55071,6 @@
       },
       "quality_flags": [
         "category_uncertain"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1128/jcm.00983-26",
-      "title": "Phylogenomic divergence among occult Heartland virus infections revealed through remnant specimen surveillance.",
-      "abstract": "Heartland virus (HRTV) is an emerging tick-borne virus capable of causing severe illness and death, yet the burden of disease is likely underestimated due to limited availability of timely diagnostics and an overlapping clinical presentation with more commonly recognized bacterial tick-borne infections. Well-characterized human specimens are critical for understanding HRTV pathogenicity and phylodynamics yet remain exceedingly rare. In this study, we performed active surveillance for HRTV disease on remnant clinical specimens undergoing evaluation for ehrlichiosis. Of the 53 individuals tested, two (3.8%) had detectable HRTV RNA. Whole-genome sequencing revealed unexpected phylogenetic divergence between isolates, challenging the prevailing assumption that HRTV exhibits strong geographic clustering and conservation. These human-derived viruses were more closely related to strains from other states than to each other, indicating greater genomic diversity than previously appreciated. These findings demonstrate the value of remnant clinical specimens as a scalable framework for surveillance and characterization of emerging tick-borne viruses. IMPORTANCE This work addresses a major barrier to understanding the epidemiology of Heartland virus, including the limited availability of clinical testing and specimens for molecular characterization. By repurposing remnant clinical specimens submitted for routine ehrlichiosis testing, we identified otherwise unrecognized Heartland virus infections, generated the first human-derived Heartland virus genomes from North Carolina, and uncovered greater viral diversity than previously recognized. These findings demonstrate a practical, scalable approach for clinical microbiology laboratories to improve detection of emerging pathogens while expanding genomic surveillance and informing public health response.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.1128/jcm.00983-26",
-      "authors": [
-        "Zychowski DL",
-        "Ursery L",
-        "Sukkestad S",
-        "Ahmed A",
-        "Giandomenico D",
-        "Zhou S",
-        "Miller M",
-        "Juliano J"
-      ],
-      "venue": "Journal of clinical microbiology",
-      "provider": "Europe PMC",
-      "doi": "10.1128/jcm.00983-26",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine",
-        "Environment",
-        "Biology"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:disease"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
       ],
       "evidence_label": "Publication record / review unverified",
       "has_abstract": true,
@@ -54709,60 +55501,6 @@
       },
       "quality_flags": [
         "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1080/02791072.2026.2775849",
-      "title": "SUD-PROM: Validation of a Patient-Reported Outcomes Measure for Patients with Substance Use Disorders.",
-      "abstract": "Patient-reported outcomes (PROs) center subjective experience in substance use disorders (SUDs) assessment. This study aimed to develop a disease-specific PROs measure for Chinese patients with SUDs (SUD-PROM) to capture quality-of-life (QoL). Following FDA PRO guidance, we built a conceptual framework and item pool from a literature review, patient interview, cognitive test, and expert consultation, then conducted pilot and formal surveys across community health centers and compulsory rehabilitation facilities. Two-stage item selection used classical test theory (CTT) and item response theory (IRT); each survey targeted more than 200 participants. Reliability, validity, and feasibility were evaluated. Minimal clinically important difference (MCID) was estimated with distribution-based methods to define risk thresholds. We enrolled 813 participants (597 SUDs; 216 non-SUDs). The final SUD-PROM comprises four domains (physiological, psychological, social, and rehabilitation), 11 subdomains, and 48 items. Cronbach's alpha values across the four domains were acceptable, and construct validity met expected standards. Distribution-based MCIDs were 12.485 (physiology), 12.127 (psychology), 6.066 (social), and 1.659 (rehabilitation). SUD-PROM is a reliable, valid, and well-structured PRO instrument that effectively assesses QoL among Chinese individuals with SUDs.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.1080/02791072.2026.2775849",
-      "authors": [
-        "Yao X",
-        "Zhang J",
-        "Hu X",
-        "Ren F",
-        "Li L",
-        "Xie L",
-        "Zheng Q",
-        "Zhang C"
-      ],
-      "venue": "Journal of psychoactive drugs",
-      "provider": "Europe PMC",
-      "doi": "10.1080/02791072.2026.2775849",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine"
-      ],
-      "category_confidence": 0.59,
-      "classification_evidence": [
-        "title:patient",
-        "abstract:patient"
-      ],
-      "explanation": {
-        "question": "This study aimed to develop a disease-specific PROs measure for Chinese patients with SUDs (SUD-PROM) to capture quality-of-life (QoL).",
-        "method": "Following FDA PRO guidance, we built a conceptual framework and item pool from a literature review, patient interview, cognitive test, and expert consultation, then conducted pilot and formal surveys across community health centers and compulsory rehabilitation facilities.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
         "findings_not_explicit_in_abstract"
       ],
       "evidence_label": "Publication record / review unverified",
@@ -55416,59 +56154,6 @@
       "has_citation_metadata": false
     },
     {
-      "id": "10.3310/nihropenres.14405.2",
-      "title": "Development and evaluation of a complex intervention designed to improve the accessibility of clinical trials for disabled and neurodivergent people: Protocol for the PRACTICALs pilot study",
-      "abstract": "Evidence suggests that disabled and neurodivergent people are frequently excluded from clinical trials by strict eligibility criteria and poorly designed or inflexible trial protocols and processes. This has a significant impact on their health and wellbeing, compromises the generalisability of findings on the safety and effectiveness of new interventions, and prevents disabled and neurodivergent people from having fair and equitable access to trial participation opportunities. Guidance on how to design trials that are inclusive of disabled and neurodivergent people is currently scarce, but protocol design and ethical approval processes have been identified as playing a key role. Consequently, this protocol reports on the development and evaluation of the Promoting Accessibility in Clinical Trials (PRACTICALs) intervention, designed for protocol contributors and research ethics committee (REC) members to improve the accessibility of clinical trials for disabled and neurodivergent people. The intervention development, undertaken in partnership with the charity Disability Rights UK and the study’s stakeholder group of disabled people and target users of the intervention, is underpinned by the Behaviour Change Wheel and guided by the Person-Based Approach. The intervention, which comprises a guidance handbook and e-learning module, incorporates 17 behaviour change techniques. It will be tested in a longitudinal, single-arm, mixed-methods pilot study to assess its acceptability, relevance and potential impact, using the Kirkpatrick Model as an evaluative tool. Participants will be 60 clinical trials researchers, REC members and Patient and Public Involvement contributors that have written, contributed to, or reviewed a clinical trial protocol or intend to do so in the three months following their enrolment in the study. We hypothesise that the PRACTICALs intervention will have an impact on clinical trial design and lead to greater representation of disabled and neurodivergent people in clinical trials, therefore promoting equity in trial participation opportunities and enhancing the generalisability of trial findings.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.3310/nihropenres.14405.2",
-      "authors": [
-        "Linnett RJ",
-        "Billany RE",
-        "Deane K",
-        "Fletcher A",
-        "Hammond M",
-        "Stevens T",
-        "Ashford P"
-      ],
-      "venue": "",
-      "provider": "Europe PMC",
-      "doi": "10.3310/nihropenres.14405.2",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:patient"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "This has a significant impact on their health and wellbeing, compromises the generalisability of findings on the safety and effectiveness of new interventions, and prevents disabled and neurodivergent people from having fair and equitable access to trial participation opportunities.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
       "id": "10.31234/vje84_v1",
       "title": "Misophonia Research, Assessment, and Treatment: Current Evidence and Priorities for the Future",
       "abstract": "Introduction: Misophonia is a disorder of decreased tolerance to specific sounds or stimuli associated with such sounds. While there is ongoing research on epidemiology, clinical features, and the biological mechanisms, more work is needed to support individuals living with misophonia. The Misophonia Research Fund (MRF) funds cutting-edge research through competitive grant programs and hosts Annual Convenings to discuss progress and barriers in the field and brainstorm challenges, opportunities, and areas for growth. This paper presents a narrative synthesis of discussions during the 2024-2026 Convenings and identifies participant-generated priorities for strengthening misophonia research and clinical care. These learnings will serve as a guide for researchers, clinicians, funders, public health partners, and those with an interest in lived experience-informed acceleration of the misophonia field. Methods: : The MRF convened its Scientific Advisory Board (SAB) members, investigators at MRF-funded institutions staff, trainees, representatives of patient advocacy organizations, and individuals with lived experience. Meetings were responsive to the needs of these stakeholders; with the incorporation of perspectives of those living with misophonia as a guiding theme. Source materials for this thematic narrative synthesis included meeting agendas, presentation slides, facilitator notes, outcomes of written exercises, meeting recordings and transcripts, and results of post-meeting surveys. The MRF staff reviewed these materials and organized participant-identified gaps, challenges, and opportunities under the MRF scientific priority areas and cross-cutting themes. Results: : Participants identified needs in four connected areas: consistent definitions and developmentally appropriate measurement; collaborative, multimodal research into mechanisms and heterogeneity; rigorous and accessible intervention research and clinical guidance; and sustained integration of lived experience into research, dissemination, and care. Cross-cutting priorities included longitudinal pediatric research, representative recruitment, shared infrastructure, workforce development, and trustworthy information for patients, families, schools, clinicians, and the public Discussion: The Convenings generated a roadmap informed by diverse field experts and partners. Near-term progress will require transparent and harmonized methods, developmentally informed research, adequately controlled intervention studies, collaborative infrastructure, and co-produced public resources that distinguish established findings from preliminary evidence. Priorities should continue to be refined and updated with broader international, clinical, and lived-experience participation and translated into specific deliverables and measures of progress.",
@@ -55626,53 +56311,6 @@
       "has_citation_metadata": false
     },
     {
-      "id": "10.21203/rs.3.rs-11912501/v1",
-      "title": "Weather Shocks and Intimate Partner Violence: Cross-location Versus Within-location Estimates",
-      "abstract": "Abstract Intimate partner violence (IPV) is a pervasive development and public health concern, and a growing literature links weather shocks to IPV using comparisons across locations. We examine whether these associations persist when the same locations are compared over time. We examine this question across India, sub-Saharan Africa (SSA), and Latin America (LA), using 52 Demographic and Health Surveys covering 50,503 local clusters linked to historical monthly weather data. We construct local measures of positive and negative temperature and rainfall shocks and examine their associations with IPV across and within locations. Cross-location estimates show that unusually hot months are associated with higher IPV in most regions and dry months with higher IPV in SSA. Most associations weaken or lose statistical significance when we compare the same locations over time. Evidence for LA is inconclusive because few locations are observed repeatedly. The findings suggest that cross-location associations between weather shocks and IPV may largely reflect persistent differences between locations.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.21203/rs.3.rs-11912501/v1",
-      "authors": [
-        "Rahman A",
-        "D'Exelle B"
-      ],
-      "venue": "",
-      "provider": "Europe PMC",
-      "doi": "10.21203/rs.3.rs-11912501/v1",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:public health"
-      ],
-      "explanation": {
-        "question": "We examine this question across India, sub-Saharan Africa (SSA), and Latin America (LA), using 52 Demographic and Health Surveys covering 50,503 local clusters linked to historical monthly weather data.",
-        "method": "",
-        "findings": "The findings suggest that cross-location associations between weather shocks and IPV may largely reflect persistent differences between locations.",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": true,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
       "id": "10.21203/rs.3.rs-12153810/v1",
       "title": "The Fiscal and Institutional Constraints on One Health Antimicrobial Resistance Governance Across 21 Countries",
       "abstract": "Abstract Background Antimicrobial resistance (AMR) requires coordinated governance across human, animal and environmental health sectors. However, the presence of national AMR governance arrangements does not necessarily indicate their operational implementation or alignment with available public resources. We examined the distribution and alignment of selected One Health AMR governance indicators across 21 countries and contextualized these arrangements within historical and projected government health expenditure. Methods : We conducted a comparative country-level ecological analysis using 2026 Tracking Antimicrobial Resistance Country Self-Assessment Survey (TrACSS) data and the World Bank's Government Health Spending Outlook projections through 2029. Four governance dimensions were examined: multisectoral One Health coordination, local-community participation, AMR investment or economic-case development, and integrated AMR surveillance. Descriptive statistics and country-level cross-tabulations were used to assess the distribution and concordance of governance indicators. Historical and projected government health expenditure were summarized using medians and interquartile ranges. Findings Of the 21 countries analyzed, 15 (71.4%) reported developed or sustained multisectoral One Health coordination, whereas only seven (33.3%) reported active local-community involvement in national AMR action-plan processes. An AMR investment or economic case was reported by 10 of 20 countries (50.0%), while 11 (55.0%) reported an established or developing integrated AMR surveillance system. Among 19 countries with complete investment and surveillance data, six (31.6%) demonstrated discordant responses, with three reporting an investment case without integrated surveillance and three reporting integrated surveillance without an investment case. Government health expenditure data were available for 18 countries. Median expenditure per capita increased from US$352.5 (IQR 34.5–1,137.5) in 2021 to a projected US$540.5 (IQR 47.5–1,234.8) under the 2029 expansion scenario. However, these projections represent broader government health expenditure rather than AMR-specific financing. Interpretation The findings demonstrate uneven development across national One Health AMR governance dimensions, particularly between multisectoral coordination and active community participation. The discordance between investment planning and integrated surveillance further highlights the distinction between formal policy commitments and the development of complementary implementation capacities. Strengthening national AMR responses requires more coordinated resource mobilization, meaningful stakeholder participation and sustained integration of surveillance across human, animal and environmental health sectors. Longitudinal assessments and independently validated implementation and financing data are needed to establish how governance arrangements translate into operational capacity.",
@@ -55703,56 +56341,6 @@
       "explanation": {
         "question": "",
         "method": "Methods : We conducted a comparative country-level ecological analysis using 2026 Tracking Antimicrobial Resistance Country Self-Assessment Survey (TrACSS) data and the World Bank's Government Health Spending Outlook projections through 2029.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.21203/rs.3.rs-12016125/v1",
-      "title": "Characterization and Radiative Impact of Saharan Dust and Biomass Burning Aerosols over Kano State, Northern Nigeria, Using Remote Sensing and Ground-Based Measurements",
-      "abstract": "Abstract Aerosols originating from Saharan dust and biomass burning significantly affect air quality, climate, and solar radiation in northern Nigeria. However, their relative contributions and radiative impacts remain poorly quantified at the state scale. This study characterizes dust and biomass burning aerosols over Kano State, northern Nigeria, for the period 2004–2024, using MODIS Aerosol Optical Depth (AOD), MERRA-2 speciated AOD, CERES radiative fluxes, AERONET ground-based measurements from Ilorin (the nearest station), and NiMet visibility observations from Kano for validation. Mean annual AOD was 0.68, with peak values in January during the Harmattan season. Dust dominated from November to March, contributing 58% of total AOD, whereas biomass burning aerosols dominated from December to February, contributing 27%. Dust events were characterized by a low Ångström Exponent (AE 1.0) and fine-mode dominance. Dust aerosols produced a mean surface shortwave radiative forcing of − 42.3 W/m² (cooling) and a top-of-atmosphere (TOA) forcing of − 15.4 W/m², whereas biomass burning aerosols produced − 58.7 W/m² at the surface and − 8.2 W/m² at the TOA. Atmospheric heating due to aerosol absorption was 26.9 W/m² for dust and 50.5 W/m² for biomass burning, indicating stronger warming aloft during biomass burning episodes. The results provide the first state-scale separation of the radiative impact of dust and biomass burning aerosols in Kano State, with implications for solar energy, public health, and climate modelling.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.21203/rs.3.rs-12016125/v1",
-      "authors": [
-        "Aliyu I",
-        "Uba S",
-        "Abdullah MG"
-      ],
-      "venue": "",
-      "provider": "Europe PMC",
-      "doi": "10.21203/rs.3.rs-12016125/v1",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine",
-        "Environment"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:public health"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "",
         "findings": "",
         "limitations": "",
         "why_it_matters": "",
@@ -55818,58 +56406,6 @@
       "has_citation_metadata": false
     },
     {
-      "id": "10.21203/rs.3.rs-11808768/v1",
-      "title": "Prevalence and determinants of stillbirth in Rwanda: A multilevel analysis of the 2019 - 2020 Demographic and Health Survey",
-      "abstract": "Abstract Background Stillbirth remains a critical public health challenge and an essential indicator of maternal and neonatal healthcare quality in low and middle-income countries. While Rwanda has made significant strides in maternal healthcare, understanding the persistent determinants of stillbirth is essential for targeted interventions. This study aimed to determine the national prevalence and identify hierarchical predictors of stillbirth among women in Rwanda. Methods A secondary analysis was conducted using data from the nationally representative 2019–2020 Rwanda Demographic and Health Survey, comprising 8,029 pregnancies and births across 500 enumeration areas. Stillbirth was defined as fetal deaths occurring at ≥ 28 weeks of gestation. To account for the complex survey design and the hierarchical nested structure of the data, survey-weighted generalized linear mixed models with a logit link and random intercepts for clusters were fitted across a four-model progression. Adjusted odds ratios with 95% confidence intervals were calculated. Results The overall weighted prevalence of stillbirth was 1.34% (95% CI: 1.10%-1.64%), corresponding to a national stillbirth rate of 13.41 per 1,000 total births (95% CI: 10.71–16.11). The null model demonstrated significant community-level clustering, with an intraclass correlation coefficient of 10.81% (95% CI: 2.74%-34.27%) and a median odds ratio of 1.83. In the fully adjusted multivariable mixed model, advancing maternal age significantly increased the odds of stillbirth (AOR = 1.16 per year, 95% CI: 1.11–1.21, p",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.21203/rs.3.rs-11808768/v1",
-      "authors": [
-        "Tegegne HF",
-        "Haimanot AB",
-        "Mengstie HA",
-        "Alemu DD",
-        "Yihunie SB"
-      ],
-      "venue": "",
-      "provider": "Europe PMC",
-      "doi": "10.21203/rs.3.rs-11808768/v1",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine",
-        "Society"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:public health"
-      ],
-      "explanation": {
-        "question": "This study aimed to determine the national prevalence and identify hierarchical predictors of stillbirth among women in Rwanda.",
-        "method": "",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
       "id": "10.21203/rs.3.rs-11872338/v1",
       "title": "Magnitude of Suicidal Ideation and Attempts and its associated factors among Women Accessing Abortion Care, North Shoa Zone, Ethiopia: A Cross-Sectional Study",
       "abstract": "Abstract Suicidal behavior during pregnancy is a major public health concern, particularly among women with unintended pregnancies seeking abortion care. However, evidence on suicidal ideation and suicide attempts in this population remains limited in low-income countries, including Ethiopia. A facility-based cross-sectional study was conducted among 426 women seeking abortion care in Fitche Town, North Shoa Zone, Ethiopia, from September to October 2022. Participants were selected using systematic random sampling. Data were collected using interviewer-administered questionnaires incorporating standardized instruments. Multivariable logistic regression was performed to identify factors associated with suicidal ideation and suicide attempts. The prevalence of suicidal ideation and suicide attempts during the current pregnancy was 57.3% (95% CI: 52.6–62.0) and 20.4% (95% CI: 16.7–24.4) respectively. Suicidal ideation was independently associated with unplanned pregnancy (AOR = 2.17, 95% CI: 1.18–4.01), poor social support (AOR = 3.05, 95% CI: 1.40–6.63), and current intimate partner violence (AOR = 5.04, 95% CI: 3.03–8.41). Suicide attempts were independently associated with depressive symptoms (AOR = 2.34, 95% CI: 1.27–4.29) and current intimate partner violence (AOR = 12.00, 95% CI: 4.11–35.03). In conclusion, suicidal ideation and suicide attempts were highly prevalent among women seeking abortion care. Integrating routine mental health assessment, psychosocial support, and screening for intimate partner violence into abortion care services may facilitate the early identification and management of women at increased risk of suicidal behavior.",
@@ -55906,57 +56442,6 @@
         "method": "Participants were selected using systematic random sampling.",
         "findings": "",
         "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.21203/rs.3.rs-12052367/v1",
-      "title": "HPLC-PDA Quantification of Nicotine in Commercial E-Liquids: Analytical Performance and Comparison with Labelled Content",
-      "abstract": "Abstract Objectives To evaluate the applicability of high-performance liquid chromatography with photodiode-array detection (HPLC-PDA) for determining nicotine concentrations in commercial e-liquids and to assess the agreement between measured and manufacturer-labelled nicotine concentrations in the context of consumer protection and public health surveillance. Methods Three commercially available e-liquids labelled with nicotine concentrations of 6, 12, and 20 mg/mL were analysed in triplicate. Calibration was conducted using five concentration levels within the range of 0.100–0.200 mg/mL. The analytical method was evaluated in terms of linearity, limits of detection (LOD) and quantification (LOQ), and repeatability. The measured concentrations were compared with the theoretical concentration of the working solutions, while the nicotine content of the original products was estimated by back-calculation, assuming a density of 1.13 g/mL. Results The calibration model demonstrated high linearity (R = 0.999624; R² = 0.999249). The LOD and LOQ were 0.0041 and 0.0124 mg/mL, respectively. Mean working-solution concentrations corresponded to 100.52%, 98.37%, and 94.12% of the theoretical concentration, with relative standard deviations of 1.51%, 0.48%, and 0.11%, respectively. Density-based back-calculation yielded estimated nicotine concentrations of 6.57, 12.40, and 20.29 mg/mL, corresponding to 109.46%, 103.30%, and 101.43% of the labelled values. Conclusions HPLC-PDA demonstrated promising analytical performance for nicotine quantification in the three e-liquids analysed. The differences between measured and labelled nicotine concentrations highlight the importance of analytical verification in quality control and consumer protection. However, the limited number of products, the use of an assumed rather than experimentally measured density, and the absence of spike/recovery experiments restrict the interpretation of the findings. Further studies involving a broader range of products, direct density measurements, and comprehensive method validation are needed to assess the potential role of this approach in public health surveillance of nicotine-containing products. These findings highlight the importance of analytical verification of manufacturer-declared nicotine concentrations as an essential component of e-liquid quality control and consumer protection. Reliable analytical methods, such as HPLC-PDA, may contribute to product quality assessment and support public health surveillance of nicotine-containing products.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.21203/rs.3.rs-12052367/v1",
-      "authors": [
-        "Leškanič¹ Š",
-        "Dorko¹ E",
-        "Poráčová² J",
-        "Nazari AS",
-        "Argalášová Ľ"
-      ],
-      "venue": "",
-      "provider": "Europe PMC",
-      "doi": "10.21203/rs.3.rs-12052367/v1",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:public health"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "However, the limited number of products, the use of an assumed rather than experimentally measured density, and the absence of spike/recovery experiments restrict the interpretation of the findings.",
-        "findings": "",
-        "limitations": "Further studies involving a broader range of products, direct density measurements, and comprehensive method validation are needed to assess the potential role of this approach in public health surveillance of nicotine-containing products.",
         "why_it_matters": "",
         "basis": "extractive_abstract",
         "has_explicit_findings": false,
@@ -56111,59 +56596,6 @@
       "explanation": {
         "question": "Abstract Objective To examine the accessibility, learning needs and implementation preferences of health science communication training among clinical nurses in Kashgar, Xinjiang, China.",
         "method": "From January to February 2026, semi-structured interviews were conducted with another 10 clinical nurses and 3 nurse managers.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.21203/rs.3.rs-11543789/v2",
-      "title": "One Health drivers of zoonotic Taenia solium in rural districts of low and middle-income countries: A systematic review and meta-analysis.",
-      "abstract": "Abstract Background Infection with Taenia solium in humans and pigs continues to be a public health problem in rural districts of low and middle-income countries (LMICs). This is attributed to weak collaboration in surveillance, prevention, control and diagnosis among different sectors. Free-ranging pigs act as reservoirs of T. solium , increasing human infection risk through close contact, poor sanitation, and consumption of undercooked pork. This systematic and meta-analysis was aimed at estimating pooled prevalence of T. solium in human, porcine cysticercosis and identify their One health drivers in LMICs. Methods A systematic search of Medline/PubMed, Embase, CINAHL, Web of Science, Cochrane database, Global Health online, Scopus and African Journals Online. ClinicalTrials.gov, Google Scholar. Open Grey database, WHO reports, FAO/WHO/WOA, and government or NGO technical reports were searched for studies published in January 2015 onwards. The systematic review was registered under PROSPERO CRD 420251023448. Random effects meta-analysis using the Der Simonian–Laird method estimated pooled prevalence. Publication bias was assessed using funnel plots and Egger’s regression test while subgroup and sensitivity analysis was used to explore heterogeneity. Results Fifty-nine studies meet the inclusion criteria for systematic review and 29 studies for meta-analysis. The pooled prevalence of porcine cysticercosis was 10.9% (95% CI: 5.1%-21.8%) based on 14 of fourteen studies involving 8,904 pigs. The pooled prevalence of human T. solium was 13% (95%CL 8.00%-20%) based on 15 studies including 25,184 participants. Most frequently studies reporting risk factors were poor sanitation and free-range pigs with each (41; 69.5%) follow by open defecation with (36; 61%), poor hygiene (26; 44.1%), poor knowledge (23; 39%), lack of meat inspection (20; 33.9%) and backyard slaughtering (17; 28.8%). Human, animal and environmental risk factors were consistently associated with transmission and highlighting the need for One health integrated interventions. Conclusion T. solium remains highly prevalent in endemic areas of LMICs. Strengthening One health surveillance, prevention, diagnosis and control strategies in human, animal and environmental sector is essential to reduce disease transmission and burden.",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.21203/rs.3.rs-11543789/v2",
-      "authors": [
-        "Chalusa M",
-        "Otieno FT",
-        "Wella K",
-        "Mkakosya RS",
-        "Kadewa W",
-        "Kainga H"
-      ],
-      "venue": "",
-      "provider": "Europe PMC",
-      "doi": "10.21203/rs.3.rs-11543789/v2",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Medicine",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Medicine",
-        "Environment"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:public health"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "This systematic and meta-analysis was aimed at estimating pooled prevalence of T. solium in human, porcine cysticercosis and identify their One health drivers in LMICs.",
         "findings": "",
         "limitations": "",
         "why_it_matters": "",
@@ -70946,56 +71378,6 @@
       "has_citation_metadata": false
     },
     {
-      "id": "10.1017/s1368980026104091",
-      "title": "The contribution of the out-of-home food sector to the national diet: a cross-sectional survey with repeated 24-h recalls of adults in England (2023-2024).",
-      "abstract": "To quantify the nutritional contribution of the out-of-home food and drink sector on adults' diets in England in terms of energy, total fat, saturated fat, sugar and salt, overall and across key demographics. Cross-sectional survey. Hierarchical multilevel models explored differences in energy intake between (1) eating occasions and (2) days, containing out-of-home food and drink v. not. Total nutritional differences by out-of-home food and drink across demographics were described. Multi-stage online survey collecting demographic data followed by five non-consecutive 24-h dietary recalls over a 2-3 week period. Four waves of data collection (September 2023-May 2024) captured seasonal differences. Adults (n 1232; 51 % female) aged 18+, registered on the Prolific online research platform. Median out-of-home eating occasion energy intakes were 440 kcal (v. 294 kcal for non-out-of-home occasions). After adjustment, energy intakes during out-of-home eating occasions were 196 kcal (95 % CI: 171, 221; p < 0·001) larger than non-out-of-home occasions. Out-of-home days contained 103 kcal (95 % CI: 29, 177; p = 0·006) more than non-out-of-home days, but evidence of association was not robust to multiple testing. Patterns were consistent across demographic groups. Out-of-home food and drink contributed a median of 11·0 % (interquartile range: 0, 23·4) energy to total weekly energy intake. Participants exceeded recommended daily nutritional intakes more often on out-of-home days v. non-out-of-home days for total fat, saturated fat, total sugars and salt. The out-of-home food and drink sector makes a substantial contribution to the national English diet, with food prepared out-of-home linked to higher energy and poorer nutritional intakes. Population-wide nutrition policies targeting the sector are needed.",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.1017/s1368980026104091",
-      "authors": [
-        "Garbutt J",
-        "Townsend N",
-        "Johnson L",
-        "Jones A",
-        "O'Flaherty M",
-        "Colombet Z",
-        "Finlay A",
-        "Robinson E"
-      ],
-      "venue": "Public health nutrition",
-      "provider": "Europe PMC",
-      "doi": "10.1017/s1368980026104091",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Unclassified",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [],
-      "category_confidence": 0,
-      "classification_evidence": [],
-      "explanation": {
-        "question": "",
-        "method": "Participants exceeded recommended daily nutritional intakes more often on out-of-home days v. non-out-of-home days for total fat, saturated fat, total sugars and salt.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
       "id": "10.1080/00221325.2026.2776363",
       "title": "Who Matters the Most? The Differential Role of Parental Rejection, Teacher-Student Conflict, and Peer Alienation in Adolescents' Short-Form Video Addiction.",
       "abstract": "Existing research has identified parental rejection, teacher-student conflict, and peer alienation as risk factors for adolescent short-form video addiction (SFVA). However, few studies have simultaneously compared their relative contributions and elucidated the mediating mechanisms in adolescents. Based on ecological systems theory and self-determination theory, a total of 1157 adolescents (grades 7-11, 49.4% boys) in Fujian province were surveyed with the Short-Form Egna Minnen av Barndoms Uppfostran (s-EMBU-C), the Student-Teacher Relationship Scale, the Inventory of Parent and Peer Attachment (IPPA), the Strengths and Difficulties Questionnaire (SDQ), and the Short-Form Video Addiction Scale. Nested model comparison revealed that the association between peer alienation and SFVA was significantly stronger than that of parental rejection and teacher-student conflict, while the difference between the latter two was not significant. Structural equation modeling indicated that peer alienation was associated with SFVA through the partial mediating role of emotional symptoms, while parental rejection was indirectly linked to SFVA via the full mediation of emotional symptoms. After controlling for parental rejection and peer alienation, neither the direct nor the indirect associations of teacher-student conflict were significant. In conclusion, this study bridges the parent-centric and peer-centric debate by establishing peer alienation as the primary predictor of adolescent SFVA and clarifying the indirect role of parental rejection. Interventions should move beyond singular frameworks, prioritizing the reduction of peer alienation alongside targeted familial emotional support to effectively alleviate adolescent SFVA.",
@@ -71077,51 +71459,6 @@
       ],
       "explanation": {
         "question": "Specifically, the study examines the prevalence of CSV (research question 1, RQ1) and subsequent disclosure (RQ2a), identifies to whom victims disclose (RQ2b), and analyzes predictors of disclosure overall (RQ3a), short-delay disclosure (RQ3b), and the choice of disclosure confidants (RQ4).",
-        "method": "",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1017/s1368980026104145",
-      "title": "Sodium content of New Zealand breakfast cereals: 2025 levels, WHO benchmarks and historical context.",
-      "abstract": "To examine the sodium (Na) content of breakfast cereals available in New Zealand in 2025, assess alignment with WHO Na benchmarks and evaluate changes in Na content using previously published New Zealand data. A cross-sectional survey of breakfast cereals in 2025 with comparison to previously published datasets (2003, 2013 and 2017). Na content (mg/100 g) was extracted from Nutrition Information Panels and reported as mean (sd) and median. Products were categorised and assessed against WHO Na benchmarks. Major New Zealand supermarkets (Woolworths, New World, PAK'nSAVE) in December 2025. A total of 268 breakfast cereal products available for retail sale. Median Na content in 2025 was 83·2 (17·1, 222·0) mg/100 g, with substantial variation across categories (6·0 (4·3, 20·3) mg/100 g in oats/porridge to 315·0 (258·8, 350·0) mg/100 g in bran cereals). Overall, 68·7 % of products met WHO Na benchmarks, ranging from 33·3 % (bran) to 90·0 % (oats/porridge). Exploratory historical comparisons suggested lower Na content in 2025 than in earlier published data, although differences varied by cereal category. Two thirds of New Zealand breakfast cereals met WHO Na benchmarks in 2025, although substantial variation was observed between categories, with bran and children's cereals remaining comparatively high in Na. Historical data suggest substantial reductions in Na content since 2003, though recent changes appear modest. Targeted reformulation of higher-Na cereal categories is still warranted.",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.1017/s1368980026104145",
-      "authors": [
-        "Chepulis S",
-        "Egli V",
-        "Chepulis L"
-      ],
-      "venue": "Public health nutrition",
-      "provider": "Europe PMC",
-      "doi": "10.1017/s1368980026104145",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Unclassified",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [],
-      "category_confidence": 0,
-      "classification_evidence": [],
-      "explanation": {
-        "question": "",
         "method": "",
         "findings": "",
         "limitations": "",
@@ -71376,55 +71713,6 @@
       "classification_evidence": [
         "abstract:management"
       ],
-      "explanation": {
-        "question": "",
-        "method": "",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1097/jom.0000000000003957",
-      "title": "Respiratory, Liver, and Kidney Function Impairment among Medical Waste Incinerator Workers: A Multicenter Comparative Cross-Sectional Study.",
-      "abstract": "To compare respiratory, hepatic, and renal outcomes between incinerator workers and non-exposed employees. This multicenter cross-sectional study compared 56 exposed workers with 56 non-exposed employees using questionnaires, spirometry, and laboratory tests. Exposed workers reported more cough (57.1% vs 28.6%), dyspnea (44.6% vs 10.7%), wheezing (50.0% vs 12.5%), and chronic bronchitis (26.8% vs 7.1%). Mean FEV₁, FEV₁/FVC, and MMEF were lower. Possible restrictive patterns occurred in 23.2%, and airflow obstruction in 12.5%. Liver or kidney abnormalities affected 25.0% of exposed workers vs 8.9% of controls. Longer employment correlated with poorer outcomes. Incinerator workers showed greater respiratory morbidity and laboratory abnormalities, supporting strengthened occupational surveillance and exposure monitoring.",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.1097/jom.0000000000003957",
-      "authors": [
-        "ElRafey DS",
-        "Elbakry EA",
-        "Soliman NE",
-        "Hassan TH",
-        "Nofal HA",
-        "Salem SGA",
-        "Khorshed EAE"
-      ],
-      "venue": "Journal of occupational and environmental medicine",
-      "provider": "Europe PMC",
-      "doi": "10.1097/jom.0000000000003957",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Unclassified",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [],
-      "category_confidence": 0,
-      "classification_evidence": [],
       "explanation": {
         "question": "",
         "method": "",
@@ -73047,51 +73335,6 @@
         "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
       },
       "quality_flags": [],
-      "evidence_label": "Preprint / not necessarily peer reviewed",
-      "has_abstract": true,
-      "has_doi": false,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.29219v1",
-      "title": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
-      "abstract": "Learning to bargain within a larger sequential decision problem requires agents to identify which exchanges to make and which proposals others will accept. When the value of an exchange is endogenous to the surrounding task, agents face sparse and high variance reward signals during bargaining. We introduce a hierarchical reinforcement-learning framework that addresses this by learning an allocation-sensitive value bridge that provides immediate post-bargaining feedback without prescribing agent behavior or relying on negotiation demonstrations. We test this framework in a four-player variant of the board game Settlers of Catan with two independently seeded self-play league runs. Our experiments demonstrate that agents trained with the value bridge win more often against common opponents, reach agreement more often, and rely more on negotiated player exchange. This performance improvement is attributable to gains in bargainer ability. Ablations show that without the value bridge the bargainer loses selectivity, performs no better than a random bargainer, and the complete agent wins well below par. These results show that economically recognizable bargaining behavior can emerge from task-oriented self-play using a learned interface between negotiation and long-horizon control.",
-      "date": "2026-12-17",
-      "url": "http://arxiv.org/abs/2612.29219v1",
-      "authors": [
-        "Mazen Hamid",
-        "Jeremy Kedziora"
-      ],
-      "venue": "arXiv",
-      "provider": "arXiv",
-      "doi": "",
-      "publication_type": "Preprint — peer review not established",
-      "category": "Unclassified",
-      "source_topics": [
-        "cs.MA"
-      ],
-      "open_access": true,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [],
-      "category_confidence": 0,
-      "classification_evidence": [],
-      "explanation": {
-        "question": "",
-        "method": "Our experiments demonstrate that agents trained with the value bridge win more often against common opponents, reach agreement more often, and rely more on negotiated player exchange.",
-        "findings": "Our experiments demonstrate that agents trained with the value bridge win more often against common opponents, reach agreement more often, and rely more on negotiated player exchange.",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": true,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain"
-      ],
       "evidence_label": "Preprint / not necessarily peer reviewed",
       "has_abstract": true,
       "has_doi": false,
@@ -83893,59 +84136,6 @@
       "has_citation_metadata": false
     },
     {
-      "id": "http://arxiv.org/abs/2612.27099v1",
-      "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
-      "abstract": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its design features have not been systematically investigated. We build Fast Temporal-IDIR (ftIDIR), a time-conditioned INR, up from a minimal base by greedy forward selection with objective rules, then tune it for speed and minimal folding within a small accuracy margin, using a public 4D lung CT dataset (DIR-Lab; 10 subjects). We test ftIDIR on two held-out datasets: a second public 4D lung CT dataset (POPI; 6 subjects) and an in-house 4D cardiac CT angiography (CCTA) dataset (7 subjects). Our network (0.14 M vs 1.1 M parameters) trains in 41 s per subject on both POPI and CCTA, 29x and 49x faster than Temporal-IDIR. On POPI, our landmark error between end inspiration and end expiration does not differ significantly from Temporal-IDIR's (0.93 vs 0.91 mm) and is significantly lower when landmarks are tracked through consecutive phases (0.92 vs 1.08 mm). On CCTA, ours achieves a higher mean Dice for labels propagated from end diastole to end systole (0.90 vs 0.88), significantly so when tracked through consecutive phases, and a significantly lower 95th-percentile Hausdorff distance when registered directly (3.8 vs 5.8 mm). Without its chain loss, Temporal-IDIR is still 8.8x slower than ours. In the worst subject, ftIDIR folds fewer voxels than Temporal-IDIR on both POPI (0.0096% vs 0.18%) and CCTA (0.00094% vs 0.39%). Thus, ftIDIR is never significantly less accurate than Temporal-IDIR on either held-out dataset, and is significantly more accurate on several measures, at a fraction of its training time and with less folding. Code: https://github.com/sudomakeinstall/ftIDIR",
-      "date": "2026-12-16",
-      "url": "http://arxiv.org/abs/2612.27099v1",
-      "authors": [
-        "Davis Marc Vigneault",
-        "Nina Maria Kerschbaumer",
-        "Charles Sillett",
-        "Gabriel Mistelbauer",
-        "Veit Sandfort",
-        "Dominik Fleischmann"
-      ],
-      "venue": "arXiv",
-      "provider": "arXiv",
-      "doi": "",
-      "publication_type": "Preprint — peer review not established",
-      "category": "AI & Computing",
-      "source_topics": [
-        "cs.CV"
-      ],
-      "open_access": true,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "AI & Computing"
-      ],
-      "category_confidence": 0.7,
-      "classification_evidence": [
-        "source:cs.cv"
-      ],
-      "explanation": {
-        "question": "We build Fast Temporal-IDIR (ftIDIR), a time-conditioned INR, up from a minimal base by greedy forward selection with objective rules, then tune it for speed and minimal folding within a small accuracy margin, using a public 4D lung CT dataset (DIR-Lab; 10 subjects).",
-        "method": "We build Fast Temporal-IDIR (ftIDIR), a time-conditioned INR, up from a minimal base by greedy forward selection with objective rules, then tune it for speed and minimal folding within a small accuracy margin, using a public 4D lung CT dataset (DIR-Lab; 10 subjects).",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Preprint / not necessarily peer reviewed",
-      "has_abstract": true,
-      "has_doi": false,
-      "has_citation_metadata": false
-    },
-    {
       "id": "http://arxiv.org/abs/2612.27082v1",
       "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
       "abstract": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot. The memory comprises an explicit URDF representing the object's geometry and joint parameters, together with separately recorded task progress and interaction outcomes. A mission planner combines this memory with the current observation to decide whether to probe for additional evidence, manipulate the object, or stop interacting with the current target. Each executed interaction updates the structured memory. RGB-D observations and tool-center-point trajectories update its joint estimates, while aligned depth observations are fused to update its part geometry. These geometric and kinematic components are stored in the URDF and guide subsequent linear or circular manipulation. Task progress and action outcomes update the remaining memory components, which the planner uses together with the URDF to select the next action. We evaluate articulated reconstruction and compare two system ablations of sequential planning and reconstruction against Full Act2See and a prior-axis condition initialized from an axis estimated and retained during a preceding Act2See interaction. In fixed real-robot setups, Act2See succeeds in 5/5 drawer runs and 4/5 door runs under a qualitative visual success criterion; single memory-disabled and prior-memory cases illustrate how retained structure changes subsequent behavior. Code and project details are available at https://lauyihong.github.io/act2see/.",
@@ -88792,214 +88982,6 @@
         "question": "",
         "method": "",
         "findings": "We found that Nanosynbacter lyticus , a model Minisyncoccota episymbiont, uses a pair of pilus-associated proteins to mediate recognition and adhesion to molecules within hosts' cell walls, including surface polysaccharides.",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": true,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1111/nph.71785",
-      "title": "The evolutionary costs of isolation and connectivity: genomic vulnerability and mutation load in alpine plants.",
-      "abstract": "Understanding how landscape connectivity shapes genomic vulnerability to climate change is central to evolutionary biology, yet replicated comparisons between continuous and fragmented alpine systems are rare. Here, we used the alpine shrub Caragana jubata as a model in a replicated mountain system, contrasting a continuous mountain chain (MC) population with three geographically independent sky island (SI) populations. By generating a chromosome-scale genome assembly and resequencing 209 individuals from 43 populations, we comprehensively analyzed population structure, demography, genomic offset, and annotation-based estimates of mutation load. Our findings reveal a striking genomic dichotomy. The MC lineage maintains higher diversity, lower inbreeding, and larger historical effective population size, whereas SI lineages show elevated inbreeding and realized mutation burden due to homozygosity exposing recessive deleterious variants under prolonged spatial isolation. SI populations also face higher projected maladaptation under future climates, flagging their heightened evolutionary susceptibility to environmental change. Moreover, the genetic indicators of genomic vulnerability differ between systems, indicating context-dependent mechanisms according to whether populations evolve as a cohesive network or isolated refugia. Collectively, our results demonstrate that demographic history and habitat connectivity jointly govern mutation load and adaptive capacity in alpine plants. Our study underscores the need for landscape-context-dependent strategies in mountain biodiversity conservation.",
-      "date": "2026-12-16",
-      "url": "https://doi.org/10.1111/nph.71785",
-      "authors": [
-        "Cui X",
-        "Li E",
-        "Zou C",
-        "Zhou K",
-        "Liu K",
-        "Luo H",
-        "Nuraliev M",
-        "Nuzhdina N"
-      ],
-      "venue": "The New phytologist",
-      "provider": "Europe PMC",
-      "doi": "10.1111/nph.71785",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Biology",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Biology"
-      ],
-      "category_confidence": 0.59,
-      "classification_evidence": [
-        "title:genomic",
-        "abstract:genomic"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "",
-        "findings": "Collectively, our results demonstrate that demographic history and habitat connectivity jointly govern mutation load and adaptive capacity in alpine plants.",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": true,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1093/aob/mcag392",
-      "title": "Within- and across-genus scaling of vessel diameter reveals positive responses to rainfall.",
-      "abstract": "Background and aims Xylem vessel diameter and vessel lumen fraction are wood anatomical traits relevant to water transport and are expected to vary with rainfall. Yet, reported associations between vessel diameter and rainfall are weak and inconsistent, which may partially reflect the pooling of taxa from different genera. Methods We tested this possibility using hydraulically weighted vessel diameter (Dh) and vessel lumen fraction (VLF) from 480 Australian native taxa across 129 genera. Linear mixed-effects models with genus-level centering partitioned trait-climate relationships into within- and across-genus components along a precipitation gradient and were compared with a conventional linear model. Key results The average within- and across-genus associations of Dh with MAP were positive, and within-genus slopes varied among genera.. The centering model explained 11.0% of variance through MAP alone (marginal R2 = 0.11) and 78.6% with MAP and taxonomic grouping in total (conditional R2 = 0.786), compared with 2.8% for the conventional model. VLF showed no significant climate relationship, with variation associated mainly with taxonomic grouping. Conclusions Separating within- and across-group responses helps explain inconsistencies in vessel size-climate scaling: vessel size generally increases with rainfall, while much remaining variation reflects genus-level baseline vessel sizes.",
-      "date": "2026-12-16",
-      "url": "https://doi.org/10.1093/aob/mcag392",
-      "authors": [
-        "Magistrado E",
-        "Towers I",
-        "Ilic J",
-        "Ball Z",
-        "Falster D"
-      ],
-      "venue": "Annals of botany",
-      "provider": "Europe PMC",
-      "doi": "10.1093/aob/mcag392",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Environment",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Environment"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:climate"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "Methods We tested this possibility using hydraulically weighted vessel diameter (Dh) and vessel lumen fraction (VLF) from 480 Australian native taxa across 129 genera.",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1111/jfb.70760",
-      "title": "First in situ observation and range extension of the brown stingray Bathytoshia lata (Garman, 1880) in deep waters off Rapa Nui.",
-      "abstract": "A mature female brown stingray Bathytoshia lata (Garman, 1880) was recorded in situ from deep waters off Rapa Nui on 14 March 2024. This sighting represents the first record of B. lata in Rapa Nui and jurisdictional Chilean waters. This observation extends the known range of this species in the southeastern Pacific Ocean, contributes to the knowledge of the poorly known batoid fauna of Rapa Nui, raises ecological questions and highlights the deepwater ecosystems in the remote and isolated Easter Island Ecoregion.",
-      "date": "2026-12-16",
-      "url": "https://doi.org/10.1111/jfb.70760",
-      "authors": [
-        "Miranda-Veliz C",
-        "Tapia-Guerra JM",
-        "Almendras D",
-        "Ebert DA",
-        "Easton EE"
-      ],
-      "venue": "Journal of fish biology",
-      "provider": "Europe PMC",
-      "doi": "10.1111/jfb.70760",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Environment",
-      "source_topics": [],
-      "open_access": false,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Environment",
-        "Biology"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:ecological"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "",
-        "findings": "",
-        "limitations": "",
-        "why_it_matters": "",
-        "basis": "extractive_abstract",
-        "has_explicit_findings": false,
-        "study_design_hint": "Evidence type not independently verified",
-        "extraction_note": "Passages are quotations or excerpts of the author-supplied abstract; not independently verified."
-      },
-      "quality_flags": [
-        "category_uncertain",
-        "findings_not_explicit_in_abstract"
-      ],
-      "evidence_label": "Publication record / review unverified",
-      "has_abstract": true,
-      "has_doi": true,
-      "has_citation_metadata": false
-    },
-    {
-      "id": "10.1098/rsos.260094",
-      "title": "Comparison of lethal and non-lethal sampling methods for sea lice monitoring on juvenile wild salmon populations on the Pacific coast of Canada.",
-      "abstract": "Monitoring sea lice in wild salmon provides critical insights into infestation dynamics and ecological risks, particularly for juvenile out-migrating salmon. Along the Pacific coast of Canada, several research and regulatory groups monitor sea lice using different methods. We compared sea lice prevalence and counts among samples collected by these groups, categorizing methods into two approaches: lethal laboratory-based and non-lethal field-based sampling. To ensure comparability, we focused on a geographic region common to all groups and divided the study period into three intervals (2006-2009, 2010-2012 and 2016-2023) based on sampling activity. Frequentist and Bayesian mixed-effects logistic and negative binomial regression models were applied to evaluate prevalence and counts of motile and non-motile stages. Results indicated consistently higher odds and counts, particularly for non-motile stages, under non-lethal field-based methods compared with lethal laboratory-based methods. While differences in fish populations, environmental conditions and procedures must be considered, the consistency of our findings underscores the effect of methodology on surveillance outcomes. As sea lice data inform aquaculture regulation and conservation policy in British Columbia, future monitoring should emphasize standardized, ecologically valid and operationally feasible protocols to improve comparability across programs.",
-      "date": "2026-12-16",
-      "url": "https://doi.org/10.1098/rsos.260094",
-      "authors": [
-        "Jyoti S",
-        "Revie CW",
-        "Stryhn H",
-        "Saksida S",
-        "Price D",
-        "Krkošek M",
-        "Stewardson L",
-        "Thakur KK"
-      ],
-      "venue": "Royal Society open science",
-      "provider": "Europe PMC",
-      "doi": "10.1098/rsos.260094",
-      "publication_type": "Biomedical record — verify article type and peer review",
-      "category": "Environment",
-      "source_topics": [],
-      "open_access": true,
-      "references": [],
-      "openalex_id": "",
-      "summary_basis": "abstract_metadata_only",
-      "insight": "Research discovery: this is a description from publication metadata, not an independently verified account of findings.",
-      "topics": [
-        "Environment"
-      ],
-      "category_confidence": 0.39,
-      "classification_evidence": [
-        "abstract:ecological"
-      ],
-      "explanation": {
-        "question": "",
-        "method": "",
-        "findings": "While differences in fish populations, environmental conditions and procedures must be considered, the consistency of our findings underscores the effect of methodology on surveillance outcomes.",
         "limitations": "",
         "why_it_matters": "",
         "basis": "extractive_abstract",
