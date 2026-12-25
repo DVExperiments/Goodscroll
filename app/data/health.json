@@ -1,102 +1,132 @@
 {
   "version": "1.6.0",
-  "updated_at": "2026-12-25T06:35:59+00:00",
+  "updated_at": "2026-12-25T18:52:27+00:00",
   "items": 1600,
-  "new_records": 460,
-  "new_unique_vs_previous": 151,
+  "new_records": 478,
+  "new_unique_vs_previous": 149,
   "sources": {
-    "OpenAlex": 0,
-    "Crossref": 85,
+    "OpenAlex": 16,
+    "Crossref": 87,
     "arXiv": 135,
     "Europe PMC": 240
   },
-  "errors": {
-    "OpenAlex": "HTTP Error 429: Too Many Requests"
-  },
-  "fallback_retained": true,
+  "errors": {},
+  "fallback_retained": false,
   "by_category": {
     "Physics": 185,
     "Unclassified": 240,
-    "Biology": 112,
+    "Environment": 154,
     "Medicine": 240,
-    "Psychology": 177,
+    "Biology": 118,
+    "Psychology": 172,
     "AI & Computing": 240,
-    "Society": 75,
-    "Robotics": 28,
+    "Society": 72,
+    "Robotics": 23,
     "Design": 10,
     "Neuroscience": 102,
-    "Environment": 153,
-    "Business": 30,
-    "Engineering": 8
+    "Business": 35,
+    "Engineering": 9
   },
   "quality_flags": {
-    "category_uncertain": 923,
-    "findings_not_explicit_in_abstract": 1102,
+    "category_uncertain": 927,
+    "findings_not_explicit_in_abstract": 1111,
     "doi_missing": 1
   },
   "quality": {
     "with_abstract": 1600,
     "without_abstract": 0,
-    "with_doi": 1236,
-    "with_open_access_indicator": 500,
-    "with_citation_metadata": 94,
-    "preprints": 363,
-    "last_7_days": 1525,
+    "with_doi": 1270,
+    "with_open_access_indicator": 481,
+    "with_citation_metadata": 108,
+    "preprints": 329,
+    "last_7_days": 1579,
     "last_30_days": 1600,
     "last_90_days": 1600,
-    "duplicate_or_replaced_candidates": 228,
-    "excluded_by_category_or_total_caps": 232,
-    "classification_uncertain": 923,
-    "without_explicit_findings": 1102,
+    "duplicate_or_replaced_candidates": 245,
+    "excluded_by_category_or_total_caps": 233,
+    "classification_uncertain": 927,
+    "without_explicit_findings": 1111,
     "by_primary_topic": {
       "Physics": 185,
       "Unclassified": 240,
-      "Biology": 112,
+      "Environment": 154,
       "Medicine": 240,
-      "Psychology": 177,
+      "Biology": 118,
+      "Psychology": 172,
       "AI & Computing": 240,
-      "Society": 75,
-      "Robotics": 28,
+      "Society": 72,
+      "Robotics": 23,
       "Design": 10,
       "Neuroscience": 102,
-      "Environment": 153,
-      "Business": 30,
-      "Engineering": 8
+      "Business": 35,
+      "Engineering": 9
     },
     "note": "Metrics describe metadata quality, not independent verification of scientific findings or peer review."
   },
   "diagnostics": {
     "OpenAlex": {
-      "accepted_before_dedup": 0,
-      "requests": [
-        {
-          "error": "HTTP Error 429: Too Many Requests"
-        }
-      ],
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    "Crossref": {
-      "accepted_before_dedup": 85,
+      "accepted_before_dedup": 16,
       "requests": [
         {
           "status": 200,
-          "bytes": 459851,
-          "elapsed_ms": 8589
+          "bytes": 721490,
+          "elapsed_ms": 749
         },
         {
           "status": 200,
-          "bytes": 610532,
-          "elapsed_ms": 8998
+          "bytes": 841332,
+          "elapsed_ms": 516
+        },
+        {
+          "status": 200,
+          "bytes": 728036,
+          "elapsed_ms": 462
+        },
+        {
+          "status": 200,
+          "bytes": 738640,
+          "elapsed_ms": 588
+        },
+        {
+          "status": 200,
+          "bytes": 713699,
+          "elapsed_ms": 693
+        },
+        {
+          "status": 200,
+          "bytes": 1006225,
+          "elapsed_ms": 519
+        },
+        {
+          "status": 200,
+          "bytes": 809218,
+          "elapsed_ms": 496
+        }
+      ],
+      "error": null
+    },
+    "Crossref": {
+      "accepted_before_dedup": 87,
+      "requests": [
+        {
+          "status": 200,
+          "bytes": 438907,
+          "elapsed_ms": 4936
+        },
+        {
+          "status": 200,
+          "bytes": 627037,
+          "elapsed_ms": 6252
         },
         {
           "status": 200,
           "bytes": 553689,
-          "elapsed_ms": 12363
+          "elapsed_ms": 5023
         },
         {
           "status": 200,
-          "bytes": 249770,
-          "elapsed_ms": 5775
+          "bytes": 248738,
+          "elapsed_ms": 6859
         }
       ],
       "error": null
@@ -107,17 +137,17 @@
         {
           "status": 200,
           "bytes": 119409,
-          "elapsed_ms": 376
+          "elapsed_ms": 372
         },
         {
           "status": 200,
           "bytes": 109372,
-          "elapsed_ms": 218
+          "elapsed_ms": 288
         },
         {
           "status": 200,
           "bytes": 120693,
-          "elapsed_ms": 423
+          "elapsed_ms": 315
         }
       ],
       "error": null
@@ -127,23 +157,23 @@
       "requests": [
         {
           "status": 200,
-          "bytes": 441544,
-          "elapsed_ms": 12750
+          "bytes": 398962,
+          "elapsed_ms": 1414
         },
         {
           "status": 200,
-          "bytes": 399681,
-          "elapsed_ms": 38202
+          "bytes": 397538,
+          "elapsed_ms": 1109
         },
         {
           "status": 200,
-          "bytes": 356972,
-          "elapsed_ms": 105504
+          "bytes": 342163,
+          "elapsed_ms": 2539
         },
         {
           "status": 200,
-          "bytes": 394967,
-          "elapsed_ms": 69569
+          "bytes": 404060,
+          "elapsed_ms": 1397
         }
       ],
       "error": null
